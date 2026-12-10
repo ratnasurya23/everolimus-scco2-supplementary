@@ -1,0 +1,195 @@
+{
+ "compound": "Everolimus",
+ "smiles": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)OCCO)C)/C)O)OC)C)C)/C)OC",
+ "Tm_exp_K": 381.0,
+ "gc_plus": {
+  "Tb_K": 962.7631452775014,
+  "Tm_GC_K": 569.3236721084188,
+  "dHvap298_kJmol": 294.05920000000003,
+  "dHfus_kJmol": 49.47496838567897,
+  "groups": {
+   "CH3": 7,
+   "CH2": 1,
+   "CH": 1,
+   "OH": 2,
+   "CH3O": 3,
+   "OCH2CH2OH": 1,
+   "CH2 (cyclic)": 12,
+   "CH (cyclic)": 13,
+   "C (cyclic)": 1,
+   "CH=CH (cyclic)": 2,
+   "CH=C (cyclic)": 2,
+   "N (cyclic)": 1,
+   "O (cyclic)": 2,
+   "CO (cyclic)": 5,
+   "(CHn=C)cyc-CH3 (n in 0..2)": 2,
+   "CHcyc-CH3": 4,
+   "CHcyc-CH2": 1,
+   "CHcyc-CH": 1,
+   "CHcyc-OH": 1,
+   "CHcyc-O-": 4,
+   "CH multiring": 2,
+   "C multiring": 1,
+   "N multiring": 1
+  }
+ },
+ "gc_plus_source": "Hukkerikar AS, Sarup B, Ten Kate A, Abildskov J, Sin G, Gani R (2012) Group-contribution+ (GC+) based estimation of properties of pure components: improved property estimation and uncertainty analysis. Fluid Phase Equilib 321:25-43, doi:10.1016/j.fluid.2012.02.010 (functional forms); group tables and fragmentation from ugropy 3.2.6, model 'Abdulelah-Gani' = Alshehri AS, Tula AK, You F, Gani R (2022) Next generation pure component property estimation models. AIChE J 68:e17469, doi:10.1002/aic.17469",
+ "mackay_source": "Mackay D, Bobra A, Chan DW, Shiu WY (1982) Vapor pressure correlations for low-volatility environmental chemicals. Environ Sci Technol 16:645-649, doi:10.1021/es00104a004",
+ "comptox": {
+  "Everolimus": {
+   "dtxsid": "DTXSID0040599",
+   "VP_25C_mmHg": {
+    "ACD/Labs Percepta 2023.1.2": 0.0,
+    "OPERA 2.6": 7.244359600749891e-09
+   },
+   "Tb_C": {
+    "OPERA 2.6": 463.0,
+    "TEST": 913.293,
+    "ACD/Labs Percepta 2023.1.2": 998.748,
+    "EPI Suite": 1133.54
+   }
+  },
+  "Valsartan": {
+   "dtxsid": "DTXSID6023735",
+   "VP_25C_mmHg": {
+    "ACD/Labs Percepta 2023.1.2": 1.06e-19,
+    "OPERA 2.6": 4.1686938347033463e-10
+   },
+   "Tb_C": {
+    "OPERA 2.6": 337.0,
+    "ACD/Labs Percepta 2023.1.2": 684.932
+   }
+  }
+ },
+ "comptox_url": {
+  "Everolimus": "https://comptox.epa.gov/dashboard/chemical/properties/DTXSID0040599",
+  "Valsartan": "https://comptox.epa.gov/dashboard/chemical/properties/DTXSID6023735"
+ },
+ "paper_method": {
+  "VP_25C_source": "OPERA 2.6 (EPA CompTox); ACD/Labs, the paper's source, gives 0.0 mmHg",
+  "VP_25C_Pa": 9.6583517661551e-07,
+  "dHsub_kJmol": 343.534168385679,
+  "dHsub_source": "GC+ dHvap(298 K) + dHfus (the paper does not give its value)"
+ },
+ "paper_check_valsartan": {
+  "vs_cm3mol": 362.9950354269904,
+  "Psat_298_Pa": 1.4132171008e-17,
+  "dHsub_kJmol": 136.8619381994632,
+  "Psat_T_Pa": {
+   "308.15": 8.418689751482423e-17,
+   "318.15": 4.525080692313893e-16,
+   "328.15": 2.1975653868995573e-15
+  },
+  "max_dev_pct": 0.7643704968385734,
+  "rows": [
+   {
+    "T_K": 308.15,
+    "P_MPa": 12.0,
+    "rho_kmol_m3": 16.4,
+    "y_exp_1e6": 3.17,
+    "y_sim_paper_1e6": 2.82,
+    "y_rebuilt_1e6": 2.8388307447470367,
+    "dG_kJmol": -102.709
+   },
+   {
+    "T_K": 308.15,
+    "P_MPa": 16.0,
+    "rho_kmol_m3": 18.4,
+    "y_exp_1e6": 3.68,
+    "y_sim_paper_1e6": 4.55,
+    "y_rebuilt_1e6": 4.581234196700045,
+    "dG_kJmol": -102.778
+   },
+   {
+    "T_K": 308.15,
+    "P_MPa": 20.0,
+    "rho_kmol_m3": 19.6,
+    "y_exp_1e6": 3.99,
+    "y_sim_paper_1e6": 5.52,
+    "y_rebuilt_1e6": 5.562193251425489,
+    "dG_kJmol": -101.985
+   },
+   {
+    "T_K": 308.15,
+    "P_MPa": 24.0,
+    "rho_kmol_m3": 20.5,
+    "y_exp_1e6": 4.74,
+    "y_sim_paper_1e6": 6.249999999999999,
+    "y_rebuilt_1e6": 6.294655916752494,
+    "dG_kJmol": -100.965
+   },
+   {
+    "T_K": 318.15,
+    "P_MPa": 12.0,
+    "rho_kmol_m3": 13.7,
+    "y_exp_1e6": 3.87,
+    "y_sim_paper_1e6": 3.3999999999999995,
+    "y_rebuilt_1e6": 3.4156761728560094,
+    "dG_kJmol": -101.84
+   },
+   {
+    "T_K": 318.15,
+    "P_MPa": 16.0,
+    "rho_kmol_m3": 16.5,
+    "y_exp_1e6": 5.31,
+    "y_sim_paper_1e6": 5.9,
+    "y_rebuilt_1e6": 5.922856098801162,
+    "dG_kJmol": -102.336
+   },
+   {
+    "T_K": 318.15,
+    "P_MPa": 20.0,
+    "rho_kmol_m3": 18.1,
+    "y_exp_1e6": 6.15,
+    "y_sim_paper_1e6": 7.37,
+    "y_rebuilt_1e6": 7.403258983052359,
+    "dG_kJmol": -101.719
+   },
+   {
+    "T_K": 318.15,
+    "P_MPa": 24.0,
+    "rho_kmol_m3": 19.3,
+    "y_exp_1e6": 7.92,
+    "y_sim_paper_1e6": 8.18,
+    "y_rebuilt_1e6": 8.2148701393679,
+    "dG_kJmol": -100.712
+   },
+   {
+    "T_K": 328.15,
+    "P_MPa": 12.0,
+    "rho_kmol_m3": 10.7,
+    "y_exp_1e6": 4.84,
+    "y_sim_paper_1e6": 4.19,
+    "y_rebuilt_1e6": 4.196601644942643,
+    "dG_kJmol": -100.848
+   },
+   {
+    "T_K": 328.15,
+    "P_MPa": 16.0,
+    "rho_kmol_m3": 14.5,
+    "y_exp_1e6": 6.45,
+    "y_sim_paper_1e6": 6.94,
+    "y_rebuilt_1e6": 6.940903693358737,
+    "dG_kJmol": -101.598
+   },
+   {
+    "T_K": 328.15,
+    "P_MPa": 20.0,
+    "rho_kmol_m3": 16.6,
+    "y_exp_1e6": 8.3,
+    "y_sim_paper_1e6": 8.97,
+    "y_rebuilt_1e6": 8.970816371419478,
+    "dG_kJmol": -101.215
+   },
+   {
+    "T_K": 328.15,
+    "P_MPa": 24.0,
+    "rho_kmol_m3": 18.0,
+    "y_exp_1e6": 10.76,
+    "y_sim_paper_1e6": 10.37,
+    "y_rebuilt_1e6": 10.37992851451885,
+    "dG_kJmol": -100.382
+   }
+  ]
+ }
+}

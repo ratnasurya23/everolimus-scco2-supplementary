@@ -1,0 +1,6 @@
+# Everolimus CHELPG charges at the optimised geometry (initial guess for the Nelder-Mead fit)
+! B3LYP 6-311G TightSCF CHELPG MORead
+%moinp "evr_opt.gbw"
+%pal nprocs 48 end
+%maxcore 3500
+* xyzfile 0 1 evr_opt.xyz

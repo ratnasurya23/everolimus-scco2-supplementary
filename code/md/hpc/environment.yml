@@ -1,0 +1,18 @@
+# Conda environment for the Everolimus / scCO2 MD study on a Linux GPU cluster
+name: evr-md
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - openmm>=8.1          # alchemical windows (CUDA platform)
+  - cuda-version=12      # set to 11.8 if nvidia-smi on the GPU node shows CUDA 11.x
+  - gromacs=2024         # box building, minimisation, equilibration (CPU)
+  - coolprop             # Span-Wagner CO2 density / compressibility
+  - numpy
+  - scipy
+  - pandas
+  - openpyxl
+  - pymbar>=4            # BAR / MBAR
+  - mdtraj               # structure analysis
+  - matplotlib
+  - scikit-image

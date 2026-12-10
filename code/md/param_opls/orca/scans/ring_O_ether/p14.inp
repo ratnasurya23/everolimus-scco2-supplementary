@@ -1,0 +1,13 @@
+# ring_O_ether: fragment (29 atoms) of Everolimus around parent atoms 48-49-54-55, dihedral frozen at 30 deg
+! B3LYP 6-311G RIJCOSX AutoAux TightSCF Opt
+%maxcore 3000
+# other rotatable heavy-atom dihedrals held at their parent values: 2
+%geom
+  MaxIter 200
+  Constraints
+    { D 2 3 8 9 C }
+    { D 3 4 6 7 C }
+    { D 3 8 9 10 C }
+  end
+end
+* xyzfile 0 1 p14.xyz

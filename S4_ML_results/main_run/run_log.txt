@@ -1,0 +1,72 @@
+[1] Loading data
+    training rows = 407, compounds = 16, external rows = 24
+    no data flags
+[2] EDA
+[3] Tuning 13 models with Optuna (objective: random 5-fold CV RMSE on the training split) ...
+    CatBoost           inner CV RMSE(log10) = 0.1035  (40 trials, 50s)
+    AdaBoost           inner CV RMSE(log10) = 0.1562  (50 trials, 170s)
+    Random Forest      inner CV RMSE(log10) = 0.1530  (40 trials, 144s)
+    Extra Trees        inner CV RMSE(log10) = 0.1323  (40 trials, 93s)
+    Gradient Boosting  inner CV RMSE(log10) = 0.1011  (50 trials, 158s)
+    XGBoost            inner CV RMSE(log10) = 0.1082  (50 trials, 30s)
+    LightGBM           inner CV RMSE(log10) = 0.1100  (50 trials, 41s)
+    Decision Tree      inner CV RMSE(log10) = 0.2201  (40 trials, 1s)
+    SVR                inner CV RMSE(log10) = 0.1036  (60 trials, 61s)
+    KNN                inner CV RMSE(log10) = 0.1945  (40 trials, 1s)
+    Gaussian Process   inner CV RMSE(log10) = 0.0766  (6 trials, 66s)
+    MLP (ANN)          inner CV RMSE(log10) = 0.0866  (40 trials, 212s)
+    Linear (MLR)       inner CV RMSE(log10) = 0.8275  (1 trials, 0s)
+[4] Hold-out, repeated K-fold, leave-one-compound-out and external prediction ...
+    best model by LOCO RMSE(log10): Extra Trees;  ensemble members: ['Extra Trees', 'CatBoost', 'XGBoost']
+[5] Feature importance
+    SHAP values for all models ...
+    drop-column / feature-group ablation / learning curves for ['CatBoost', 'AdaBoost', 'Random Forest', 'Extra Trees'] ...
+[6] Figures
+   figure: 01_target_distribution.png
+   figure: 02_isotherms_all_compounds.png
+   figure: 03_logy_vs_density.png
+   figure: 04_correlation_heatmaps.png
+   figure: 05_mutual_information_vif.png
+   figure: 06_applicability_domain_ranges.png
+   figure: 07_holdout_model_comparison.png
+   figure: 08_parity_holdout_all_models.png
+   figure: 09_repeated_cv_boxplots.png
+   figure: 10_loco_model_comparison.png
+   figure: 11_parity_loco_all_models.png
+   figure: 12_loco_per_compound_heatmap.png
+   figure: 13_loco_isotherms_Extra_Trees.png
+   figure: 13_loco_isotherms_CatBoost.png
+   figure: 13_loco_isotherms_AdaBoost.png
+   figure: 13_loco_isotherms_Random_Forest.png
+   figure: 14_residuals_CatBoost.png
+   figure: 14_residuals_AdaBoost.png
+   figure: 14_residuals_Random_Forest.png
+   figure: 14_residuals_Extra_Trees.png
+   figure: 15_learning_curves.png
+   figure: 16_williams_plot.png
+   figure: 17_fi_native_heatmap.png
+   figure: 18_fi_permutation_heatmap.png
+   figure: 19_fi_shap_heatmap.png
+   figure: 18b_permutation_importance_bars.png
+   figure: 20_shap_beeswarm_CatBoost.png
+   figure: 20_shap_beeswarm_AdaBoost.png
+   figure: 20_shap_beeswarm_Random_Forest.png
+   figure: 20_shap_beeswarm_Extra_Trees.png
+   figure: 21_shap_dependence_best.png
+   figure: 22_shap_interaction_heatmap.png
+   figure: 23_pdp_ice_best.png
+   figure: 24_pdp_2d_best.png
+   figure: 25_drop_column_importance.png
+   figure: 26_feature_group_ablation.png
+   figure: 27_consensus_feature_importance.png
+   figure: 28_external_isotherms_all_models.png
+   figure: 29_external_parity_all_models.png
+   figure: 30_external_metrics.png
+   figure: 31_external_prediction_intervals.png
+   figure: 32_external_shap_contributions.png
+   figure: 33_nearest_training_compounds.png
+   figure: 34_optuna_history.png
+   figure: 35_validation_overview.png
+[7] Excel workbook
+   workbook: results/ML_results.xlsx
+Done in 14.1 min. Results in results

@@ -1,0 +1,13 @@
+# OCCO_a: fragment (26 atoms) of Everolimus around parent atoms 49-54-55-56, dihedral frozen at 150 deg
+! B3LYP 6-311G RIJCOSX AutoAux TightSCF Opt
+%maxcore 3000
+# other rotatable heavy-atom dihedrals held at their parent values: 2
+%geom
+  MaxIter 200
+  Constraints
+    { D 3 6 7 8 C }
+    { D 2 3 6 7 C }
+    { D 6 7 8 9 C }
+  end
+end
+* xyzfile 0 1 p22.xyz

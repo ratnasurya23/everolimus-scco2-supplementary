@@ -1,0 +1,12 @@
+# linker_c: fragment (30 atoms) of Everolimus around parent atoms 43-45-46-47, dihedral frozen at 105 deg
+! B3LYP 6-311G RIJCOSX AutoAux TightSCF Opt
+%maxcore 3000
+# other rotatable heavy-atom dihedrals held at their parent values: 1
+%geom
+  MaxIter 200
+  Constraints
+    { D 1 3 4 5 C }
+    { D 0 1 3 4 C }
+  end
+end
+* xyzfile 0 1 p19.xyz

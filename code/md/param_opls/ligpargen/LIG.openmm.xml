@@ -1,0 +1,1506 @@
+<!--       Generated with LigParGen 3.0.1   --> 
+<!--        William L. Jorgensen Lab  -->
+<!--    OPLS Force Field with CM1A derived Atomic Charges  -->
+<ForceField>
+<AtomTypes>
+<Type name="opls_800" class="C800" element="C" mass="12.011"/>
+<Type name="opls_801" class="C801" element="C" mass="12.011"/>
+<Type name="opls_802" class="C802" element="C" mass="12.011"/>
+<Type name="opls_803" class="C803" element="C" mass="12.011"/>
+<Type name="opls_804" class="C804" element="C" mass="12.011"/>
+<Type name="opls_805" class="C805" element="C" mass="12.011"/>
+<Type name="opls_806" class="C806" element="C" mass="12.011"/>
+<Type name="opls_807" class="C807" element="C" mass="12.011"/>
+<Type name="opls_808" class="C808" element="C" mass="12.011"/>
+<Type name="opls_809" class="O809" element="O" mass="15.999"/>
+<Type name="opls_810" class="C810" element="C" mass="12.011"/>
+<Type name="opls_811" class="C811" element="C" mass="12.011"/>
+<Type name="opls_812" class="O812" element="O" mass="15.999"/>
+<Type name="opls_813" class="C813" element="C" mass="12.011"/>
+<Type name="opls_814" class="O814" element="O" mass="15.999"/>
+<Type name="opls_815" class="C815" element="C" mass="12.011"/>
+<Type name="opls_816" class="C816" element="C" mass="12.011"/>
+<Type name="opls_817" class="C817" element="C" mass="12.011"/>
+<Type name="opls_818" class="O818" element="O" mass="15.999"/>
+<Type name="opls_819" class="C819" element="C" mass="12.011"/>
+<Type name="opls_820" class="C820" element="C" mass="12.011"/>
+<Type name="opls_821" class="C821" element="C" mass="12.011"/>
+<Type name="opls_822" class="C822" element="C" mass="12.011"/>
+<Type name="opls_823" class="C823" element="C" mass="12.011"/>
+<Type name="opls_824" class="C824" element="C" mass="12.011"/>
+<Type name="opls_825" class="O825" element="O" mass="15.999"/>
+<Type name="opls_826" class="C826" element="C" mass="12.011"/>
+<Type name="opls_827" class="O827" element="O" mass="15.999"/>
+<Type name="opls_828" class="C828" element="C" mass="12.011"/>
+<Type name="opls_829" class="C829" element="C" mass="12.011"/>
+<Type name="opls_830" class="O830" element="O" mass="15.999"/>
+<Type name="opls_831" class="C831" element="C" mass="12.011"/>
+<Type name="opls_832" class="C832" element="C" mass="12.011"/>
+<Type name="opls_833" class="C833" element="C" mass="12.011"/>
+<Type name="opls_834" class="C834" element="C" mass="12.011"/>
+<Type name="opls_835" class="C835" element="C" mass="12.011"/>
+<Type name="opls_836" class="C836" element="C" mass="12.011"/>
+<Type name="opls_837" class="C837" element="C" mass="12.011"/>
+<Type name="opls_838" class="C838" element="C" mass="12.011"/>
+<Type name="opls_839" class="C839" element="C" mass="12.011"/>
+<Type name="opls_840" class="C840" element="C" mass="12.011"/>
+<Type name="opls_841" class="C841" element="C" mass="12.011"/>
+<Type name="opls_842" class="C842" element="C" mass="12.011"/>
+<Type name="opls_843" class="C843" element="C" mass="12.011"/>
+<Type name="opls_844" class="C844" element="C" mass="12.011"/>
+<Type name="opls_845" class="C845" element="C" mass="12.011"/>
+<Type name="opls_846" class="C846" element="C" mass="12.011"/>
+<Type name="opls_847" class="C847" element="C" mass="12.011"/>
+<Type name="opls_848" class="C848" element="C" mass="12.011"/>
+<Type name="opls_849" class="C849" element="C" mass="12.011"/>
+<Type name="opls_850" class="C850" element="C" mass="12.011"/>
+<Type name="opls_851" class="O851" element="O" mass="15.999"/>
+<Type name="opls_852" class="O852" element="O" mass="15.999"/>
+<Type name="opls_853" class="C853" element="C" mass="12.011"/>
+<Type name="opls_854" class="O854" element="O" mass="15.999"/>
+<Type name="opls_855" class="C855" element="C" mass="12.011"/>
+<Type name="opls_856" class="O856" element="O" mass="15.999"/>
+<Type name="opls_857" class="N857" element="N" mass="14.007"/>
+<Type name="opls_858" class="C858" element="C" mass="12.011"/>
+<Type name="opls_859" class="C859" element="C" mass="12.011"/>
+<Type name="opls_860" class="C860" element="C" mass="12.011"/>
+<Type name="opls_861" class="C861" element="C" mass="12.011"/>
+<Type name="opls_862" class="C862" element="C" mass="12.011"/>
+<Type name="opls_863" class="C863" element="C" mass="12.011"/>
+<Type name="opls_864" class="O864" element="O" mass="15.999"/>
+<Type name="opls_865" class="O865" element="O" mass="15.999"/>
+<Type name="opls_866" class="O866" element="O" mass="15.999"/>
+<Type name="opls_867" class="C867" element="C" mass="12.011"/>
+<Type name="opls_868" class="H868" element="H" mass="1.008"/>
+<Type name="opls_869" class="H869" element="H" mass="1.008"/>
+<Type name="opls_870" class="H870" element="H" mass="1.008"/>
+<Type name="opls_871" class="H871" element="H" mass="1.008"/>
+<Type name="opls_872" class="H872" element="H" mass="1.008"/>
+<Type name="opls_873" class="H873" element="H" mass="1.008"/>
+<Type name="opls_874" class="H874" element="H" mass="1.008"/>
+<Type name="opls_875" class="H875" element="H" mass="1.008"/>
+<Type name="opls_876" class="H876" element="H" mass="1.008"/>
+<Type name="opls_877" class="H877" element="H" mass="1.008"/>
+<Type name="opls_878" class="H878" element="H" mass="1.008"/>
+<Type name="opls_879" class="H879" element="H" mass="1.008"/>
+<Type name="opls_880" class="H880" element="H" mass="1.008"/>
+<Type name="opls_881" class="H881" element="H" mass="1.008"/>
+<Type name="opls_882" class="H882" element="H" mass="1.008"/>
+<Type name="opls_883" class="H883" element="H" mass="1.008"/>
+<Type name="opls_884" class="H884" element="H" mass="1.008"/>
+<Type name="opls_885" class="H885" element="H" mass="1.008"/>
+<Type name="opls_886" class="H886" element="H" mass="1.008"/>
+<Type name="opls_887" class="H887" element="H" mass="1.008"/>
+<Type name="opls_888" class="H888" element="H" mass="1.008"/>
+<Type name="opls_889" class="H889" element="H" mass="1.008"/>
+<Type name="opls_890" class="H890" element="H" mass="1.008"/>
+<Type name="opls_891" class="H891" element="H" mass="1.008"/>
+<Type name="opls_892" class="H892" element="H" mass="1.008"/>
+<Type name="opls_893" class="H893" element="H" mass="1.008"/>
+<Type name="opls_894" class="H894" element="H" mass="1.008"/>
+<Type name="opls_895" class="H895" element="H" mass="1.008"/>
+<Type name="opls_896" class="H896" element="H" mass="1.008"/>
+<Type name="opls_897" class="H897" element="H" mass="1.008"/>
+<Type name="opls_898" class="H898" element="H" mass="1.008"/>
+<Type name="opls_899" class="H899" element="H" mass="1.008"/>
+<Type name="opls_9500" class="H9500" element="H" mass="1.008"/>
+<Type name="opls_9501" class="H9501" element="H" mass="1.008"/>
+<Type name="opls_9502" class="H9502" element="H" mass="1.008"/>
+<Type name="opls_9503" class="H9503" element="H" mass="1.008"/>
+<Type name="opls_9504" class="H9504" element="H" mass="1.008"/>
+<Type name="opls_9505" class="H9505" element="H" mass="1.008"/>
+<Type name="opls_9506" class="H9506" element="H" mass="1.008"/>
+<Type name="opls_9507" class="H9507" element="H" mass="1.008"/>
+<Type name="opls_9508" class="H9508" element="H" mass="1.008"/>
+<Type name="opls_9509" class="H9509" element="H" mass="1.008"/>
+<Type name="opls_9510" class="H9510" element="H" mass="1.008"/>
+<Type name="opls_9511" class="H9511" element="H" mass="1.008"/>
+<Type name="opls_9512" class="H9512" element="H" mass="1.008"/>
+<Type name="opls_9513" class="H9513" element="H" mass="1.008"/>
+<Type name="opls_9514" class="H9514" element="H" mass="1.008"/>
+<Type name="opls_9515" class="H9515" element="H" mass="1.008"/>
+<Type name="opls_9516" class="H9516" element="H" mass="1.008"/>
+<Type name="opls_9517" class="H9517" element="H" mass="1.008"/>
+<Type name="opls_9518" class="H9518" element="H" mass="1.008"/>
+<Type name="opls_9519" class="H9519" element="H" mass="1.008"/>
+<Type name="opls_9520" class="H9520" element="H" mass="1.008"/>
+<Type name="opls_9521" class="H9521" element="H" mass="1.008"/>
+<Type name="opls_9522" class="H9522" element="H" mass="1.008"/>
+<Type name="opls_9523" class="H9523" element="H" mass="1.008"/>
+<Type name="opls_9524" class="H9524" element="H" mass="1.008"/>
+<Type name="opls_9525" class="H9525" element="H" mass="1.008"/>
+<Type name="opls_9526" class="H9526" element="H" mass="1.008"/>
+<Type name="opls_9527" class="H9527" element="H" mass="1.008"/>
+<Type name="opls_9528" class="H9528" element="H" mass="1.008"/>
+<Type name="opls_9529" class="H9529" element="H" mass="1.008"/>
+<Type name="opls_9530" class="H9530" element="H" mass="1.008"/>
+<Type name="opls_9531" class="H9531" element="H" mass="1.008"/>
+<Type name="opls_9532" class="H9532" element="H" mass="1.008"/>
+<Type name="opls_9533" class="H9533" element="H" mass="1.008"/>
+<Type name="opls_9534" class="H9534" element="H" mass="1.008"/>
+<Type name="opls_9535" class="H9535" element="H" mass="1.008"/>
+<Type name="opls_9536" class="H9536" element="H" mass="1.008"/>
+<Type name="opls_9537" class="H9537" element="H" mass="1.008"/>
+<Type name="opls_9538" class="H9538" element="H" mass="1.008"/>
+<Type name="opls_9539" class="H9539" element="H" mass="1.008"/>
+<Type name="opls_9540" class="H9540" element="H" mass="1.008"/>
+<Type name="opls_9541" class="H9541" element="H" mass="1.008"/>
+<Type name="opls_9542" class="H9542" element="H" mass="1.008"/>
+<Type name="opls_9543" class="H9543" element="H" mass="1.008"/>
+<Type name="opls_9544" class="H9544" element="H" mass="1.008"/>
+<Type name="opls_9545" class="H9545" element="H" mass="1.008"/>
+<Type name="opls_9546" class="H9546" element="H" mass="1.008"/>
+<Type name="opls_9547" class="H9547" element="H" mass="1.008"/>
+<Type name="opls_9548" class="H9548" element="H" mass="1.008"/>
+<Type name="opls_9549" class="H9549" element="H" mass="1.008"/>
+<Type name="opls_9550" class="H9550" element="H" mass="1.008"/>
+</AtomTypes>
+<Residues>
+<Residue name="LIG">
+<Atom name="C00" type="opls_800"/>
+<Atom name="C01" type="opls_801"/>
+<Atom name="C02" type="opls_802"/>
+<Atom name="C03" type="opls_803"/>
+<Atom name="C04" type="opls_804"/>
+<Atom name="C05" type="opls_805"/>
+<Atom name="C06" type="opls_806"/>
+<Atom name="C07" type="opls_807"/>
+<Atom name="C08" type="opls_808"/>
+<Atom name="O09" type="opls_809"/>
+<Atom name="C0A" type="opls_810"/>
+<Atom name="C0B" type="opls_811"/>
+<Atom name="O0C" type="opls_812"/>
+<Atom name="C0D" type="opls_813"/>
+<Atom name="O0E" type="opls_814"/>
+<Atom name="C0F" type="opls_815"/>
+<Atom name="C0G" type="opls_816"/>
+<Atom name="C0H" type="opls_817"/>
+<Atom name="O0I" type="opls_818"/>
+<Atom name="C0J" type="opls_819"/>
+<Atom name="C0K" type="opls_820"/>
+<Atom name="C0M" type="opls_821"/>
+<Atom name="C0N" type="opls_822"/>
+<Atom name="C0O" type="opls_823"/>
+<Atom name="C0P" type="opls_824"/>
+<Atom name="O0Q" type="opls_825"/>
+<Atom name="C0R" type="opls_826"/>
+<Atom name="O0S" type="opls_827"/>
+<Atom name="C0T" type="opls_828"/>
+<Atom name="C0U" type="opls_829"/>
+<Atom name="O0V" type="opls_830"/>
+<Atom name="C0W" type="opls_831"/>
+<Atom name="C0X" type="opls_832"/>
+<Atom name="C0Y" type="opls_833"/>
+<Atom name="C0Z" type="opls_834"/>
+<Atom name="C10" type="opls_835"/>
+<Atom name="C11" type="opls_836"/>
+<Atom name="C12" type="opls_837"/>
+<Atom name="C13" type="opls_838"/>
+<Atom name="C14" type="opls_839"/>
+<Atom name="C15" type="opls_840"/>
+<Atom name="C16" type="opls_841"/>
+<Atom name="C17" type="opls_842"/>
+<Atom name="C18" type="opls_843"/>
+<Atom name="C19" type="opls_844"/>
+<Atom name="C1A" type="opls_845"/>
+<Atom name="C1B" type="opls_846"/>
+<Atom name="C1C" type="opls_847"/>
+<Atom name="C1D" type="opls_848"/>
+<Atom name="C1E" type="opls_849"/>
+<Atom name="C1F" type="opls_850"/>
+<Atom name="O1G" type="opls_851"/>
+<Atom name="O1H" type="opls_852"/>
+<Atom name="C1I" type="opls_853"/>
+<Atom name="O1J" type="opls_854"/>
+<Atom name="C1K" type="opls_855"/>
+<Atom name="O1M" type="opls_856"/>
+<Atom name="N1N" type="opls_857"/>
+<Atom name="C1O" type="opls_858"/>
+<Atom name="C1P" type="opls_859"/>
+<Atom name="C1Q" type="opls_860"/>
+<Atom name="C1R" type="opls_861"/>
+<Atom name="C1S" type="opls_862"/>
+<Atom name="C1T" type="opls_863"/>
+<Atom name="O1U" type="opls_864"/>
+<Atom name="O1V" type="opls_865"/>
+<Atom name="O1W" type="opls_866"/>
+<Atom name="C1X" type="opls_867"/>
+<Atom name="H1Y" type="opls_868"/>
+<Atom name="H1Z" type="opls_869"/>
+<Atom name="H20" type="opls_870"/>
+<Atom name="H21" type="opls_871"/>
+<Atom name="H22" type="opls_872"/>
+<Atom name="H23" type="opls_873"/>
+<Atom name="H24" type="opls_874"/>
+<Atom name="H25" type="opls_875"/>
+<Atom name="H26" type="opls_876"/>
+<Atom name="H27" type="opls_877"/>
+<Atom name="H28" type="opls_878"/>
+<Atom name="H29" type="opls_879"/>
+<Atom name="H2A" type="opls_880"/>
+<Atom name="H2B" type="opls_881"/>
+<Atom name="H2C" type="opls_882"/>
+<Atom name="H2D" type="opls_883"/>
+<Atom name="H2E" type="opls_884"/>
+<Atom name="H2F" type="opls_885"/>
+<Atom name="H2G" type="opls_886"/>
+<Atom name="H2H" type="opls_887"/>
+<Atom name="H2I" type="opls_888"/>
+<Atom name="H2J" type="opls_889"/>
+<Atom name="H2K" type="opls_890"/>
+<Atom name="H2M" type="opls_891"/>
+<Atom name="H2N" type="opls_892"/>
+<Atom name="H2O" type="opls_893"/>
+<Atom name="H2P" type="opls_894"/>
+<Atom name="H2Q" type="opls_895"/>
+<Atom name="H2R" type="opls_896"/>
+<Atom name="H2S" type="opls_897"/>
+<Atom name="H2T" type="opls_898"/>
+<Atom name="H2U" type="opls_899"/>
+<Atom name="H2V" type="opls_9500"/>
+<Atom name="H2W" type="opls_9501"/>
+<Atom name="H2X" type="opls_9502"/>
+<Atom name="H2Y" type="opls_9503"/>
+<Atom name="H2Z" type="opls_9504"/>
+<Atom name="H30" type="opls_9505"/>
+<Atom name="H31" type="opls_9506"/>
+<Atom name="H32" type="opls_9507"/>
+<Atom name="H33" type="opls_9508"/>
+<Atom name="H34" type="opls_9509"/>
+<Atom name="H35" type="opls_9510"/>
+<Atom name="H36" type="opls_9511"/>
+<Atom name="H37" type="opls_9512"/>
+<Atom name="H38" type="opls_9513"/>
+<Atom name="H39" type="opls_9514"/>
+<Atom name="H3A" type="opls_9515"/>
+<Atom name="H3B" type="opls_9516"/>
+<Atom name="H3C" type="opls_9517"/>
+<Atom name="H3D" type="opls_9518"/>
+<Atom name="H3E" type="opls_9519"/>
+<Atom name="H3F" type="opls_9520"/>
+<Atom name="H3G" type="opls_9521"/>
+<Atom name="H3H" type="opls_9522"/>
+<Atom name="H3I" type="opls_9523"/>
+<Atom name="H3J" type="opls_9524"/>
+<Atom name="H3K" type="opls_9525"/>
+<Atom name="H3M" type="opls_9526"/>
+<Atom name="H3N" type="opls_9527"/>
+<Atom name="H3O" type="opls_9528"/>
+<Atom name="H3P" type="opls_9529"/>
+<Atom name="H3Q" type="opls_9530"/>
+<Atom name="H3R" type="opls_9531"/>
+<Atom name="H3S" type="opls_9532"/>
+<Atom name="H3T" type="opls_9533"/>
+<Atom name="H3U" type="opls_9534"/>
+<Atom name="H3V" type="opls_9535"/>
+<Atom name="H3W" type="opls_9536"/>
+<Atom name="H3X" type="opls_9537"/>
+<Atom name="H3Y" type="opls_9538"/>
+<Atom name="H3Z" type="opls_9539"/>
+<Atom name="H40" type="opls_9540"/>
+<Atom name="H41" type="opls_9541"/>
+<Atom name="H42" type="opls_9542"/>
+<Atom name="H43" type="opls_9543"/>
+<Atom name="H44" type="opls_9544"/>
+<Atom name="H45" type="opls_9545"/>
+<Atom name="H46" type="opls_9546"/>
+<Atom name="H47" type="opls_9547"/>
+<Atom name="H48" type="opls_9548"/>
+<Atom name="H49" type="opls_9549"/>
+<Atom name="H4A" type="opls_9550"/>
+<Bond from="1" to="0"/>
+<Bond from="2" to="1"/>
+<Bond from="3" to="2"/>
+<Bond from="4" to="2"/>
+<Bond from="5" to="4"/>
+<Bond from="6" to="5"/>
+<Bond from="7" to="6"/>
+<Bond from="8" to="7"/>
+<Bond from="9" to="8"/>
+<Bond from="10" to="9"/>
+<Bond from="11" to="10"/>
+<Bond from="12" to="11"/>
+<Bond from="13" to="8"/>
+<Bond from="14" to="13"/>
+<Bond from="15" to="14"/>
+<Bond from="16" to="13"/>
+<Bond from="17" to="0"/>
+<Bond from="18" to="17"/>
+<Bond from="19" to="17"/>
+<Bond from="20" to="19"/>
+<Bond from="21" to="19"/>
+<Bond from="22" to="21"/>
+<Bond from="23" to="22"/>
+<Bond from="24" to="22"/>
+<Bond from="25" to="24"/>
+<Bond from="26" to="24"/>
+<Bond from="27" to="26"/>
+<Bond from="28" to="27"/>
+<Bond from="29" to="26"/>
+<Bond from="30" to="29"/>
+<Bond from="31" to="29"/>
+<Bond from="32" to="31"/>
+<Bond from="33" to="31"/>
+<Bond from="34" to="33"/>
+<Bond from="35" to="34"/>
+<Bond from="36" to="34"/>
+<Bond from="37" to="36"/>
+<Bond from="38" to="37"/>
+<Bond from="39" to="38"/>
+<Bond from="40" to="39"/>
+<Bond from="41" to="40"/>
+<Bond from="42" to="41"/>
+<Bond from="43" to="41"/>
+<Bond from="44" to="43"/>
+<Bond from="45" to="44"/>
+<Bond from="46" to="45"/>
+<Bond from="47" to="46"/>
+<Bond from="48" to="47"/>
+<Bond from="49" to="48"/>
+<Bond from="50" to="48"/>
+<Bond from="51" to="50"/>
+<Bond from="52" to="50"/>
+<Bond from="53" to="50"/>
+<Bond from="54" to="53"/>
+<Bond from="55" to="53"/>
+<Bond from="56" to="55"/>
+<Bond from="57" to="55"/>
+<Bond from="58" to="57"/>
+<Bond from="59" to="58"/>
+<Bond from="60" to="59"/>
+<Bond from="61" to="60"/>
+<Bond from="62" to="61"/>
+<Bond from="63" to="62"/>
+<Bond from="64" to="63"/>
+<Bond from="65" to="63"/>
+<Bond from="66" to="43"/>
+<Bond from="67" to="66"/>
+<Bond from="68" to="67"/>
+<Bond from="69" to="67"/>
+<Bond from="70" to="67"/>
+<Bond from="71" to="43"/>
+<Bond from="72" to="44"/>
+<Bond from="73" to="44"/>
+<Bond from="74" to="45"/>
+<Bond from="75" to="46"/>
+<Bond from="76" to="46"/>
+<Bond from="77" to="47"/>
+<Bond from="78" to="47"/>
+<Bond from="79" to="48"/>
+<Bond from="80" to="49"/>
+<Bond from="81" to="49"/>
+<Bond from="82" to="49"/>
+<Bond from="83" to="51"/>
+<Bond from="84" to="58"/>
+<Bond from="85" to="58"/>
+<Bond from="86" to="59"/>
+<Bond from="87" to="59"/>
+<Bond from="88" to="60"/>
+<Bond from="89" to="60"/>
+<Bond from="90" to="61"/>
+<Bond from="91" to="61"/>
+<Bond from="92" to="62"/>
+<Bond from="93" to="1"/>
+<Bond from="94" to="2"/>
+<Bond from="95" to="3"/>
+<Bond from="96" to="3"/>
+<Bond from="97" to="3"/>
+<Bond from="98" to="4"/>
+<Bond from="99" to="4"/>
+<Bond from="100" to="5"/>
+<Bond from="101" to="6"/>
+<Bond from="102" to="6"/>
+<Bond from="103" to="7"/>
+<Bond from="104" to="7"/>
+<Bond from="105" to="8"/>
+<Bond from="106" to="10"/>
+<Bond from="107" to="10"/>
+<Bond from="108" to="11"/>
+<Bond from="109" to="11"/>
+<Bond from="110" to="12"/>
+<Bond from="111" to="13"/>
+<Bond from="112" to="15"/>
+<Bond from="113" to="15"/>
+<Bond from="114" to="15"/>
+<Bond from="115" to="16"/>
+<Bond from="116" to="16"/>
+<Bond from="117" to="0"/>
+<Bond from="118" to="0"/>
+<Bond from="119" to="19"/>
+<Bond from="120" to="20"/>
+<Bond from="121" to="20"/>
+<Bond from="122" to="20"/>
+<Bond from="123" to="21"/>
+<Bond from="124" to="23"/>
+<Bond from="125" to="23"/>
+<Bond from="126" to="23"/>
+<Bond from="127" to="24"/>
+<Bond from="128" to="25"/>
+<Bond from="129" to="26"/>
+<Bond from="130" to="28"/>
+<Bond from="131" to="28"/>
+<Bond from="132" to="28"/>
+<Bond from="133" to="31"/>
+<Bond from="134" to="32"/>
+<Bond from="135" to="32"/>
+<Bond from="136" to="32"/>
+<Bond from="137" to="33"/>
+<Bond from="138" to="33"/>
+<Bond from="139" to="34"/>
+<Bond from="140" to="35"/>
+<Bond from="141" to="35"/>
+<Bond from="142" to="35"/>
+<Bond from="143" to="36"/>
+<Bond from="144" to="37"/>
+<Bond from="145" to="38"/>
+<Bond from="146" to="39"/>
+<Bond from="147" to="40"/>
+<Bond from="148" to="42"/>
+<Bond from="149" to="42"/>
+<Bond from="150" to="42"/>
+<Bond from="16" to="5"/>
+<Bond from="52" to="45"/>
+<Bond from="62" to="57"/>
+<Bond from="65" to="1"/>
+</Residue>
+</Residues>
+<HarmonicBondForce>
+<Bond class1="C801" class2="C800" length="0.152900" k="224262.400000"/>
+<Bond class1="C802" class2="C801" length="0.152900" k="224262.400000"/>
+<Bond class1="C803" class2="C802" length="0.152900" k="224262.400000"/>
+<Bond class1="C804" class2="C802" length="0.152900" k="224262.400000"/>
+<Bond class1="C805" class2="C804" length="0.152900" k="224262.400000"/>
+<Bond class1="C806" class2="C805" length="0.152900" k="224262.400000"/>
+<Bond class1="C807" class2="C806" length="0.152900" k="224262.400000"/>
+<Bond class1="C808" class2="C807" length="0.152900" k="224262.400000"/>
+<Bond class1="O809" class2="C808" length="0.141000" k="267776.000000"/>
+<Bond class1="C810" class2="O809" length="0.141000" k="267776.000000"/>
+<Bond class1="C811" class2="C810" length="0.152900" k="224262.400000"/>
+<Bond class1="O812" class2="C811" length="0.141000" k="267776.000000"/>
+<Bond class1="C813" class2="C808" length="0.152900" k="224262.400000"/>
+<Bond class1="O814" class2="C813" length="0.141000" k="267776.000000"/>
+<Bond class1="C815" class2="O814" length="0.141000" k="267776.000000"/>
+<Bond class1="C816" class2="C813" length="0.152900" k="224262.400000"/>
+<Bond class1="C817" class2="C800" length="0.152200" k="265265.600000"/>
+<Bond class1="O818" class2="C817" length="0.122900" k="476976.000000"/>
+<Bond class1="C819" class2="C817" length="0.152200" k="265265.600000"/>
+<Bond class1="C820" class2="C819" length="0.152900" k="224262.400000"/>
+<Bond class1="C821" class2="C819" length="0.151000" k="265265.600000"/>
+<Bond class1="C822" class2="C821" length="0.134000" k="459403.200000"/>
+<Bond class1="C823" class2="C822" length="0.151000" k="265265.600000"/>
+<Bond class1="C824" class2="C822" length="0.151000" k="265265.600000"/>
+<Bond class1="O825" class2="C824" length="0.141000" k="267776.000000"/>
+<Bond class1="C826" class2="C824" length="0.152900" k="224262.400000"/>
+<Bond class1="O827" class2="C826" length="0.141000" k="267776.000000"/>
+<Bond class1="C828" class2="O827" length="0.141000" k="267776.000000"/>
+<Bond class1="C829" class2="C826" length="0.152200" k="265265.600000"/>
+<Bond class1="O830" class2="C829" length="0.122900" k="476976.000000"/>
+<Bond class1="C831" class2="C829" length="0.152200" k="265265.600000"/>
+<Bond class1="C832" class2="C831" length="0.152900" k="224262.400000"/>
+<Bond class1="C833" class2="C831" length="0.152900" k="224262.400000"/>
+<Bond class1="C834" class2="C833" length="0.152900" k="224262.400000"/>
+<Bond class1="C835" class2="C834" length="0.152900" k="224262.400000"/>
+<Bond class1="C836" class2="C834" length="0.151000" k="265265.600000"/>
+<Bond class1="C837" class2="C836" length="0.134000" k="459403.200000"/>
+<Bond class1="C838" class2="C837" length="0.146000" k="322168.000000"/>
+<Bond class1="C839" class2="C838" length="0.134500" k="459403.200000"/>
+<Bond class1="C840" class2="C839" length="0.146000" k="322168.000000"/>
+<Bond class1="C841" class2="C840" length="0.134000" k="459403.200000"/>
+<Bond class1="C842" class2="C841" length="0.151000" k="265265.600000"/>
+<Bond class1="C843" class2="C841" length="0.151000" k="265265.600000"/>
+<Bond class1="C844" class2="C843" length="0.152900" k="224262.400000"/>
+<Bond class1="C845" class2="C844" length="0.152900" k="224262.400000"/>
+<Bond class1="C846" class2="C845" length="0.152900" k="224262.400000"/>
+<Bond class1="C847" class2="C846" length="0.152900" k="224262.400000"/>
+<Bond class1="C848" class2="C847" length="0.152900" k="224262.400000"/>
+<Bond class1="C849" class2="C848" length="0.152900" k="224262.400000"/>
+<Bond class1="C850" class2="C848" length="0.152900" k="224262.400000"/>
+<Bond class1="O851" class2="C850" length="0.138000" k="267776.000000"/>
+<Bond class1="O852" class2="C850" length="0.138000" k="267776.000000"/>
+<Bond class1="C853" class2="C850" length="0.152200" k="265265.600000"/>
+<Bond class1="O854" class2="C853" length="0.122900" k="476976.000000"/>
+<Bond class1="C855" class2="C853" length="0.151000" k="292880.000000"/>
+<Bond class1="O856" class2="C855" length="0.122900" k="476976.000000"/>
+<Bond class1="N857" class2="C855" length="0.133500" k="410032.000000"/>
+<Bond class1="C858" class2="N857" length="0.144900" k="282001.600000"/>
+<Bond class1="C859" class2="C858" length="0.152900" k="224262.400000"/>
+<Bond class1="C860" class2="C859" length="0.152900" k="224262.400000"/>
+<Bond class1="C861" class2="C860" length="0.152900" k="224262.400000"/>
+<Bond class1="C862" class2="C861" length="0.152900" k="224262.400000"/>
+<Bond class1="C863" class2="C862" length="0.152200" k="265265.600000"/>
+<Bond class1="O864" class2="C863" length="0.122900" k="476976.000000"/>
+<Bond class1="O865" class2="C863" length="0.132700" k="179075.200000"/>
+<Bond class1="O866" class2="C843" length="0.141000" k="267776.000000"/>
+<Bond class1="C867" class2="O866" length="0.141000" k="267776.000000"/>
+<Bond class1="H868" class2="C867" length="0.109000" k="284512.000000"/>
+<Bond class1="H869" class2="C867" length="0.109000" k="284512.000000"/>
+<Bond class1="H870" class2="C867" length="0.109000" k="284512.000000"/>
+<Bond class1="H871" class2="C843" length="0.109000" k="284512.000000"/>
+<Bond class1="H872" class2="C844" length="0.109000" k="284512.000000"/>
+<Bond class1="H873" class2="C844" length="0.109000" k="284512.000000"/>
+<Bond class1="H874" class2="C845" length="0.109000" k="284512.000000"/>
+<Bond class1="H875" class2="C846" length="0.109000" k="284512.000000"/>
+<Bond class1="H876" class2="C846" length="0.109000" k="284512.000000"/>
+<Bond class1="H877" class2="C847" length="0.109000" k="284512.000000"/>
+<Bond class1="H878" class2="C847" length="0.109000" k="284512.000000"/>
+<Bond class1="H879" class2="C848" length="0.109000" k="284512.000000"/>
+<Bond class1="H880" class2="C849" length="0.109000" k="284512.000000"/>
+<Bond class1="H881" class2="C849" length="0.109000" k="284512.000000"/>
+<Bond class1="H882" class2="C849" length="0.109000" k="284512.000000"/>
+<Bond class1="H883" class2="O851" length="0.094500" k="462750.400000"/>
+<Bond class1="H884" class2="C858" length="0.109000" k="284512.000000"/>
+<Bond class1="H885" class2="C858" length="0.109000" k="284512.000000"/>
+<Bond class1="H886" class2="C859" length="0.109000" k="284512.000000"/>
+<Bond class1="H887" class2="C859" length="0.109000" k="284512.000000"/>
+<Bond class1="H888" class2="C860" length="0.109000" k="284512.000000"/>
+<Bond class1="H889" class2="C860" length="0.109000" k="284512.000000"/>
+<Bond class1="H890" class2="C861" length="0.109000" k="284512.000000"/>
+<Bond class1="H891" class2="C861" length="0.109000" k="284512.000000"/>
+<Bond class1="H892" class2="C862" length="0.109000" k="284512.000000"/>
+<Bond class1="H893" class2="C801" length="0.109000" k="284512.000000"/>
+<Bond class1="H894" class2="C802" length="0.109000" k="284512.000000"/>
+<Bond class1="H895" class2="C803" length="0.109000" k="284512.000000"/>
+<Bond class1="H896" class2="C803" length="0.109000" k="284512.000000"/>
+<Bond class1="H897" class2="C803" length="0.109000" k="284512.000000"/>
+<Bond class1="H898" class2="C804" length="0.109000" k="284512.000000"/>
+<Bond class1="H899" class2="C804" length="0.109000" k="284512.000000"/>
+<Bond class1="H9500" class2="C805" length="0.109000" k="284512.000000"/>
+<Bond class1="H9501" class2="C806" length="0.109000" k="284512.000000"/>
+<Bond class1="H9502" class2="C806" length="0.109000" k="284512.000000"/>
+<Bond class1="H9503" class2="C807" length="0.109000" k="284512.000000"/>
+<Bond class1="H9504" class2="C807" length="0.109000" k="284512.000000"/>
+<Bond class1="H9505" class2="C808" length="0.109000" k="284512.000000"/>
+<Bond class1="H9506" class2="C810" length="0.109000" k="284512.000000"/>
+<Bond class1="H9507" class2="C810" length="0.109000" k="284512.000000"/>
+<Bond class1="H9508" class2="C811" length="0.109000" k="284512.000000"/>
+<Bond class1="H9509" class2="C811" length="0.109000" k="284512.000000"/>
+<Bond class1="H9510" class2="O812" length="0.094500" k="462750.400000"/>
+<Bond class1="H9511" class2="C813" length="0.109000" k="284512.000000"/>
+<Bond class1="H9512" class2="C815" length="0.109000" k="284512.000000"/>
+<Bond class1="H9513" class2="C815" length="0.109000" k="284512.000000"/>
+<Bond class1="H9514" class2="C815" length="0.109000" k="284512.000000"/>
+<Bond class1="H9515" class2="C816" length="0.109000" k="284512.000000"/>
+<Bond class1="H9516" class2="C816" length="0.109000" k="284512.000000"/>
+<Bond class1="H9517" class2="C800" length="0.109000" k="284512.000000"/>
+<Bond class1="H9518" class2="C800" length="0.109000" k="284512.000000"/>
+<Bond class1="H9519" class2="C819" length="0.109000" k="284512.000000"/>
+<Bond class1="H9520" class2="C820" length="0.109000" k="284512.000000"/>
+<Bond class1="H9521" class2="C820" length="0.109000" k="284512.000000"/>
+<Bond class1="H9522" class2="C820" length="0.109000" k="284512.000000"/>
+<Bond class1="H9523" class2="C821" length="0.108000" k="284512.000000"/>
+<Bond class1="H9524" class2="C823" length="0.109000" k="284512.000000"/>
+<Bond class1="H9525" class2="C823" length="0.109000" k="284512.000000"/>
+<Bond class1="H9526" class2="C823" length="0.109000" k="284512.000000"/>
+<Bond class1="H9527" class2="C824" length="0.109000" k="284512.000000"/>
+<Bond class1="H9528" class2="O825" length="0.094500" k="462750.400000"/>
+<Bond class1="H9529" class2="C826" length="0.109000" k="284512.000000"/>
+<Bond class1="H9530" class2="C828" length="0.109000" k="284512.000000"/>
+<Bond class1="H9531" class2="C828" length="0.109000" k="284512.000000"/>
+<Bond class1="H9532" class2="C828" length="0.109000" k="284512.000000"/>
+<Bond class1="H9533" class2="C831" length="0.109000" k="284512.000000"/>
+<Bond class1="H9534" class2="C832" length="0.109000" k="284512.000000"/>
+<Bond class1="H9535" class2="C832" length="0.109000" k="284512.000000"/>
+<Bond class1="H9536" class2="C832" length="0.109000" k="284512.000000"/>
+<Bond class1="H9537" class2="C833" length="0.109000" k="284512.000000"/>
+<Bond class1="H9538" class2="C833" length="0.109000" k="284512.000000"/>
+<Bond class1="H9539" class2="C834" length="0.109000" k="284512.000000"/>
+<Bond class1="H9540" class2="C835" length="0.109000" k="284512.000000"/>
+<Bond class1="H9541" class2="C835" length="0.109000" k="284512.000000"/>
+<Bond class1="H9542" class2="C835" length="0.109000" k="284512.000000"/>
+<Bond class1="H9543" class2="C836" length="0.108000" k="284512.000000"/>
+<Bond class1="H9544" class2="C837" length="0.108000" k="284512.000000"/>
+<Bond class1="H9545" class2="C838" length="0.108000" k="284512.000000"/>
+<Bond class1="H9546" class2="C839" length="0.108000" k="284512.000000"/>
+<Bond class1="H9547" class2="C840" length="0.108000" k="284512.000000"/>
+<Bond class1="H9548" class2="C842" length="0.109000" k="284512.000000"/>
+<Bond class1="H9549" class2="C842" length="0.109000" k="284512.000000"/>
+<Bond class1="H9550" class2="C842" length="0.109000" k="284512.000000"/>
+<Bond class1="C816" class2="C805" length="0.152900" k="224262.400000"/>
+<Bond class1="O852" class2="C845" length="0.141000" k="267776.000000"/>
+<Bond class1="C862" class2="N857" length="0.144900" k="282001.600000"/>
+<Bond class1="O865" class2="C801" length="0.141000" k="267776.000000"/>
+</HarmonicBondForce>
+<HarmonicAngleForce>
+<Angle class1="C802" class2="C801" class3="C800" angle="1.966986" k="488.272800"/>
+<Angle class1="C803" class2="C802" class3="C801" angle="1.966986" k="488.272800"/>
+<Angle class1="C804" class2="C802" class3="C801" angle="1.966986" k="488.272800"/>
+<Angle class1="C805" class2="C804" class3="C802" angle="1.966986" k="488.272800"/>
+<Angle class1="C806" class2="C805" class3="C804" angle="1.966986" k="488.272800"/>
+<Angle class1="C807" class2="C806" class3="C805" angle="1.966986" k="488.272800"/>
+<Angle class1="C808" class2="C807" class3="C806" angle="1.966986" k="488.272800"/>
+<Angle class1="O809" class2="C808" class3="C807" angle="1.911136" k="418.400000"/>
+<Angle class1="C810" class2="O809" class3="C808" angle="1.911136" k="502.080000"/>
+<Angle class1="C811" class2="C810" class3="O809" angle="1.911136" k="418.400000"/>
+<Angle class1="O812" class2="C811" class3="C810" angle="1.911136" k="418.400000"/>
+<Angle class1="C813" class2="C808" class3="C807" angle="1.966986" k="488.272800"/>
+<Angle class1="O814" class2="C813" class3="C808" angle="1.911136" k="418.400000"/>
+<Angle class1="C815" class2="O814" class3="C813" angle="1.911136" k="502.080000"/>
+<Angle class1="C816" class2="C813" class3="C808" angle="1.966986" k="488.272800"/>
+<Angle class1="C817" class2="C800" class3="C801" angle="1.939061" k="527.184000"/>
+<Angle class1="O818" class2="C817" class3="C800" angle="2.101376" k="669.440000"/>
+<Angle class1="C819" class2="C817" class3="C800" angle="2.024582" k="585.760000"/>
+<Angle class1="C820" class2="C819" class3="C817" angle="1.939061" k="527.184000"/>
+<Angle class1="C821" class2="C819" class3="C817" angle="1.954769" k="527.184000"/>
+<Angle class1="C822" class2="C821" class3="C819" angle="2.164208" k="585.760000"/>
+<Angle class1="C823" class2="C822" class3="C821" angle="2.164208" k="585.760000"/>
+<Angle class1="C824" class2="C822" class3="C821" angle="2.164208" k="585.760000"/>
+<Angle class1="O825" class2="C824" class3="C822" angle="1.911136" k="418.400000"/>
+<Angle class1="C826" class2="C824" class3="C822" angle="1.939061" k="527.184000"/>
+<Angle class1="O827" class2="C826" class3="C824" angle="1.911136" k="418.400000"/>
+<Angle class1="C828" class2="O827" class3="C826" angle="1.911136" k="502.080000"/>
+<Angle class1="C829" class2="C826" class3="C824" angle="1.939061" k="527.184000"/>
+<Angle class1="O830" class2="C829" class3="C826" angle="2.101376" k="669.440000"/>
+<Angle class1="C831" class2="C829" class3="C826" angle="2.024582" k="585.760000"/>
+<Angle class1="C832" class2="C831" class3="C829" angle="1.939061" k="527.184000"/>
+<Angle class1="C833" class2="C831" class3="C829" angle="1.939061" k="527.184000"/>
+<Angle class1="C834" class2="C833" class3="C831" angle="1.966986" k="488.272800"/>
+<Angle class1="C835" class2="C834" class3="C833" angle="1.966986" k="488.272800"/>
+<Angle class1="C836" class2="C834" class3="C833" angle="1.939061" k="527.184000"/>
+<Angle class1="C837" class2="C836" class3="C834" angle="2.164208" k="585.760000"/>
+<Angle class1="C838" class2="C837" class3="C836" angle="2.164208" k="585.760000"/>
+<Angle class1="C839" class2="C838" class3="C837" angle="2.164208" k="585.760000"/>
+<Angle class1="C840" class2="C839" class3="C838" angle="2.164208" k="585.760000"/>
+<Angle class1="C841" class2="C840" class3="C839" angle="2.164208" k="585.760000"/>
+<Angle class1="C842" class2="C841" class3="C840" angle="2.164208" k="585.760000"/>
+<Angle class1="C843" class2="C841" class3="C840" angle="2.164208" k="585.760000"/>
+<Angle class1="C844" class2="C843" class3="C841" angle="1.939061" k="527.184000"/>
+<Angle class1="C845" class2="C844" class3="C843" angle="1.966986" k="488.272800"/>
+<Angle class1="C846" class2="C845" class3="C844" angle="1.966986" k="488.272800"/>
+<Angle class1="C847" class2="C846" class3="C845" angle="1.966986" k="488.272800"/>
+<Angle class1="C848" class2="C847" class3="C846" angle="1.966986" k="488.272800"/>
+<Angle class1="C849" class2="C848" class3="C847" angle="1.966986" k="488.272800"/>
+<Angle class1="C850" class2="C848" class3="C847" angle="1.966986" k="488.272800"/>
+<Angle class1="O851" class2="C850" class3="C848" angle="1.911136" k="418.400000"/>
+<Angle class1="O852" class2="C850" class3="C848" angle="1.911136" k="418.400000"/>
+<Angle class1="C853" class2="C850" class3="C848" angle="1.939061" k="527.184000"/>
+<Angle class1="O854" class2="C853" class3="C850" angle="2.101376" k="669.440000"/>
+<Angle class1="C855" class2="C853" class3="C850" angle="2.045526" k="669.440000"/>
+<Angle class1="O856" class2="C855" class3="C853" angle="2.118830" k="669.440000"/>
+<Angle class1="N857" class2="C855" class3="C853" angle="2.035054" k="585.760000"/>
+<Angle class1="C858" class2="N857" class3="C855" angle="2.127556" k="418.400000"/>
+<Angle class1="C859" class2="C858" class3="N857" angle="1.914626" k="669.440000"/>
+<Angle class1="C860" class2="C859" class3="C858" angle="1.966986" k="488.272800"/>
+<Angle class1="C861" class2="C860" class3="C859" angle="1.966986" k="488.272800"/>
+<Angle class1="C862" class2="C861" class3="C860" angle="1.966986" k="488.272800"/>
+<Angle class1="C863" class2="C862" class3="C861" angle="1.939061" k="527.184000"/>
+<Angle class1="O864" class2="C863" class3="C862" angle="2.101376" k="669.440000"/>
+<Angle class1="O865" class2="C863" class3="C862" angle="1.944297" k="677.808000"/>
+<Angle class1="O866" class2="C843" class3="C841" angle="1.911136" k="418.400000"/>
+<Angle class1="C867" class2="O866" class3="C843" angle="1.911136" k="502.080000"/>
+<Angle class1="H868" class2="C867" class3="O866" angle="1.911136" k="292.880000"/>
+<Angle class1="H869" class2="C867" class3="O866" angle="1.911136" k="292.880000"/>
+<Angle class1="H870" class2="C867" class3="O866" angle="1.911136" k="292.880000"/>
+<Angle class1="H871" class2="C843" class3="C841" angle="1.911136" k="292.880000"/>
+<Angle class1="H872" class2="C844" class3="C843" angle="1.932079" k="313.800000"/>
+<Angle class1="H873" class2="C844" class3="C843" angle="1.932079" k="313.800000"/>
+<Angle class1="H874" class2="C845" class3="C844" angle="1.932079" k="313.800000"/>
+<Angle class1="H875" class2="C846" class3="C845" angle="1.932079" k="313.800000"/>
+<Angle class1="H876" class2="C846" class3="C845" angle="1.932079" k="313.800000"/>
+<Angle class1="H877" class2="C847" class3="C846" angle="1.932079" k="313.800000"/>
+<Angle class1="H878" class2="C847" class3="C846" angle="1.932079" k="313.800000"/>
+<Angle class1="H879" class2="C848" class3="C847" angle="1.932079" k="313.800000"/>
+<Angle class1="H880" class2="C849" class3="C848" angle="1.932079" k="313.800000"/>
+<Angle class1="H881" class2="C849" class3="C848" angle="1.932079" k="313.800000"/>
+<Angle class1="H882" class2="C849" class3="C848" angle="1.932079" k="313.800000"/>
+<Angle class1="H883" class2="O851" class3="C850" angle="1.893682" k="460.240000"/>
+<Angle class1="H884" class2="C858" class3="N857" angle="1.911136" k="292.880000"/>
+<Angle class1="H885" class2="C858" class3="N857" angle="1.911136" k="292.880000"/>
+<Angle class1="H886" class2="C859" class3="C858" angle="1.932079" k="313.800000"/>
+<Angle class1="H887" class2="C859" class3="C858" angle="1.932079" k="313.800000"/>
+<Angle class1="H888" class2="C860" class3="C859" angle="1.932079" k="313.800000"/>
+<Angle class1="H889" class2="C860" class3="C859" angle="1.932079" k="313.800000"/>
+<Angle class1="H890" class2="C861" class3="C860" angle="1.932079" k="313.800000"/>
+<Angle class1="H891" class2="C861" class3="C860" angle="1.932079" k="313.800000"/>
+<Angle class1="H892" class2="C862" class3="C861" angle="1.932079" k="313.800000"/>
+<Angle class1="H893" class2="C801" class3="C800" angle="1.932079" k="313.800000"/>
+<Angle class1="H894" class2="C802" class3="C801" angle="1.932079" k="313.800000"/>
+<Angle class1="H895" class2="C803" class3="C802" angle="1.932079" k="313.800000"/>
+<Angle class1="H896" class2="C803" class3="C802" angle="1.932079" k="313.800000"/>
+<Angle class1="H897" class2="C803" class3="C802" angle="1.932079" k="313.800000"/>
+<Angle class1="H898" class2="C804" class3="C802" angle="1.932079" k="313.800000"/>
+<Angle class1="H899" class2="C804" class3="C802" angle="1.932079" k="313.800000"/>
+<Angle class1="H9500" class2="C805" class3="C804" angle="1.932079" k="313.800000"/>
+<Angle class1="H9501" class2="C806" class3="C805" angle="1.932079" k="313.800000"/>
+<Angle class1="H9502" class2="C806" class3="C805" angle="1.932079" k="313.800000"/>
+<Angle class1="H9503" class2="C807" class3="C806" angle="1.932079" k="313.800000"/>
+<Angle class1="H9504" class2="C807" class3="C806" angle="1.932079" k="313.800000"/>
+<Angle class1="H9505" class2="C808" class3="C807" angle="1.932079" k="313.800000"/>
+<Angle class1="H9506" class2="C810" class3="O809" angle="1.911136" k="292.880000"/>
+<Angle class1="H9507" class2="C810" class3="O809" angle="1.911136" k="292.880000"/>
+<Angle class1="H9508" class2="C811" class3="C810" angle="1.932079" k="313.800000"/>
+<Angle class1="H9509" class2="C811" class3="C810" angle="1.932079" k="313.800000"/>
+<Angle class1="H9510" class2="O812" class3="C811" angle="1.893682" k="460.240000"/>
+<Angle class1="H9511" class2="C813" class3="C808" angle="1.932079" k="313.800000"/>
+<Angle class1="H9512" class2="C815" class3="O814" angle="1.911136" k="292.880000"/>
+<Angle class1="H9513" class2="C815" class3="O814" angle="1.911136" k="292.880000"/>
+<Angle class1="H9514" class2="C815" class3="O814" angle="1.911136" k="292.880000"/>
+<Angle class1="H9515" class2="C816" class3="C813" angle="1.932079" k="313.800000"/>
+<Angle class1="H9516" class2="C816" class3="C813" angle="1.932079" k="313.800000"/>
+<Angle class1="H9517" class2="C800" class3="C801" angle="1.932079" k="313.800000"/>
+<Angle class1="H9518" class2="C800" class3="C801" angle="1.932079" k="313.800000"/>
+<Angle class1="H9519" class2="C819" class3="C817" angle="1.911136" k="292.880000"/>
+<Angle class1="H9520" class2="C820" class3="C819" angle="1.932079" k="313.800000"/>
+<Angle class1="H9521" class2="C820" class3="C819" angle="1.932079" k="313.800000"/>
+<Angle class1="H9522" class2="C820" class3="C819" angle="1.932079" k="313.800000"/>
+<Angle class1="H9523" class2="C821" class3="C819" angle="2.042035" k="292.880000"/>
+<Angle class1="H9524" class2="C823" class3="C822" angle="1.911136" k="292.880000"/>
+<Angle class1="H9525" class2="C823" class3="C822" angle="1.911136" k="292.880000"/>
+<Angle class1="H9526" class2="C823" class3="C822" angle="1.911136" k="292.880000"/>
+<Angle class1="H9527" class2="C824" class3="C822" angle="1.911136" k="292.880000"/>
+<Angle class1="H9528" class2="O825" class3="C824" angle="1.893682" k="460.240000"/>
+<Angle class1="H9529" class2="C826" class3="C824" angle="1.932079" k="313.800000"/>
+<Angle class1="H9530" class2="C828" class3="O827" angle="1.911136" k="292.880000"/>
+<Angle class1="H9531" class2="C828" class3="O827" angle="1.911136" k="292.880000"/>
+<Angle class1="H9532" class2="C828" class3="O827" angle="1.911136" k="292.880000"/>
+<Angle class1="H9533" class2="C831" class3="C829" angle="1.911136" k="292.880000"/>
+<Angle class1="H9534" class2="C832" class3="C831" angle="1.932079" k="313.800000"/>
+<Angle class1="H9535" class2="C832" class3="C831" angle="1.932079" k="313.800000"/>
+<Angle class1="H9536" class2="C832" class3="C831" angle="1.932079" k="313.800000"/>
+<Angle class1="H9537" class2="C833" class3="C831" angle="1.932079" k="313.800000"/>
+<Angle class1="H9538" class2="C833" class3="C831" angle="1.932079" k="313.800000"/>
+<Angle class1="H9539" class2="C834" class3="C833" angle="1.932079" k="313.800000"/>
+<Angle class1="H9540" class2="C835" class3="C834" angle="1.932079" k="313.800000"/>
+<Angle class1="H9541" class2="C835" class3="C834" angle="1.932079" k="313.800000"/>
+<Angle class1="H9542" class2="C835" class3="C834" angle="1.932079" k="313.800000"/>
+<Angle class1="H9543" class2="C836" class3="C834" angle="2.042035" k="292.880000"/>
+<Angle class1="H9544" class2="C837" class3="C836" angle="2.094395" k="292.880000"/>
+<Angle class1="H9545" class2="C838" class3="C837" angle="2.094395" k="292.880000"/>
+<Angle class1="H9546" class2="C839" class3="C838" angle="2.094395" k="292.880000"/>
+<Angle class1="H9547" class2="C840" class3="C839" angle="2.094395" k="292.880000"/>
+<Angle class1="H9548" class2="C842" class3="C841" angle="1.911136" k="292.880000"/>
+<Angle class1="H9549" class2="C842" class3="C841" angle="1.911136" k="292.880000"/>
+<Angle class1="H9550" class2="C842" class3="C841" angle="1.911136" k="292.880000"/>
+<Angle class1="O865" class2="C801" class3="C802" angle="1.911136" k="418.400000"/>
+<Angle class1="H893" class2="C801" class3="C802" angle="1.932079" k="313.800000"/>
+<Angle class1="C804" class2="C802" class3="C803" angle="1.966986" k="488.272800"/>
+<Angle class1="H894" class2="C802" class3="C803" angle="1.932079" k="313.800000"/>
+<Angle class1="H894" class2="C802" class3="C804" angle="1.932079" k="313.800000"/>
+<Angle class1="H898" class2="C804" class3="C805" angle="1.932079" k="313.800000"/>
+<Angle class1="H899" class2="C804" class3="C805" angle="1.932079" k="313.800000"/>
+<Angle class1="C816" class2="C805" class3="C806" angle="1.966986" k="488.272800"/>
+<Angle class1="H9500" class2="C805" class3="C806" angle="1.932079" k="313.800000"/>
+<Angle class1="H9501" class2="C806" class3="C807" angle="1.932079" k="313.800000"/>
+<Angle class1="H9502" class2="C806" class3="C807" angle="1.932079" k="313.800000"/>
+<Angle class1="H9503" class2="C807" class3="C808" angle="1.932079" k="313.800000"/>
+<Angle class1="H9504" class2="C807" class3="C808" angle="1.932079" k="313.800000"/>
+<Angle class1="C813" class2="C808" class3="O809" angle="1.911136" k="418.400000"/>
+<Angle class1="H9505" class2="C808" class3="O809" angle="1.911136" k="292.880000"/>
+<Angle class1="H9506" class2="C810" class3="C811" angle="1.932079" k="313.800000"/>
+<Angle class1="H9507" class2="C810" class3="C811" angle="1.932079" k="313.800000"/>
+<Angle class1="H9508" class2="C811" class3="O812" angle="1.911136" k="292.880000"/>
+<Angle class1="H9509" class2="C811" class3="O812" angle="1.911136" k="292.880000"/>
+<Angle class1="H9505" class2="C808" class3="C813" angle="1.932079" k="313.800000"/>
+<Angle class1="C816" class2="C813" class3="O814" angle="1.911136" k="418.400000"/>
+<Angle class1="H9511" class2="C813" class3="O814" angle="1.911136" k="292.880000"/>
+<Angle class1="H9511" class2="C813" class3="C816" angle="1.932079" k="313.800000"/>
+<Angle class1="C804" class2="C805" class3="C816" angle="1.966986" k="488.272800"/>
+<Angle class1="H9500" class2="C805" class3="C816" angle="1.932079" k="313.800000"/>
+<Angle class1="H9517" class2="C800" class3="C817" angle="1.911136" k="292.880000"/>
+<Angle class1="H9518" class2="C800" class3="C817" angle="1.911136" k="292.880000"/>
+<Angle class1="C819" class2="C817" class3="O818" angle="2.101376" k="669.440000"/>
+<Angle class1="C821" class2="C819" class3="C820" angle="1.939061" k="527.184000"/>
+<Angle class1="H9519" class2="C819" class3="C820" angle="1.932079" k="313.800000"/>
+<Angle class1="H9519" class2="C819" class3="C821" angle="1.911136" k="292.880000"/>
+<Angle class1="H9523" class2="C821" class3="C822" angle="2.094395" k="292.880000"/>
+<Angle class1="C824" class2="C822" class3="C823" angle="2.268928" k="585.760000"/>
+<Angle class1="C826" class2="C824" class3="O825" angle="1.911136" k="418.400000"/>
+<Angle class1="H9527" class2="C824" class3="O825" angle="1.911136" k="292.880000"/>
+<Angle class1="H9527" class2="C824" class3="C826" angle="1.932079" k="313.800000"/>
+<Angle class1="C829" class2="C826" class3="O827" angle="1.911136" k="418.400000"/>
+<Angle class1="H9529" class2="C826" class3="O827" angle="1.911136" k="292.880000"/>
+<Angle class1="H9529" class2="C826" class3="C829" angle="1.911136" k="292.880000"/>
+<Angle class1="C831" class2="C829" class3="O830" angle="2.101376" k="669.440000"/>
+<Angle class1="C833" class2="C831" class3="C832" angle="1.966986" k="488.272800"/>
+<Angle class1="H9533" class2="C831" class3="C832" angle="1.932079" k="313.800000"/>
+<Angle class1="H9533" class2="C831" class3="C833" angle="1.932079" k="313.800000"/>
+<Angle class1="H9537" class2="C833" class3="C834" angle="1.932079" k="313.800000"/>
+<Angle class1="H9538" class2="C833" class3="C834" angle="1.932079" k="313.800000"/>
+<Angle class1="C836" class2="C834" class3="C835" angle="1.939061" k="527.184000"/>
+<Angle class1="H9539" class2="C834" class3="C835" angle="1.932079" k="313.800000"/>
+<Angle class1="H9539" class2="C834" class3="C836" angle="1.911136" k="292.880000"/>
+<Angle class1="H9543" class2="C836" class3="C837" angle="2.094395" k="292.880000"/>
+<Angle class1="H9544" class2="C837" class3="C838" angle="2.094395" k="292.880000"/>
+<Angle class1="H9545" class2="C838" class3="C839" angle="2.094395" k="292.880000"/>
+<Angle class1="H9546" class2="C839" class3="C840" angle="2.094395" k="292.880000"/>
+<Angle class1="H9547" class2="C840" class3="C841" angle="2.094395" k="292.880000"/>
+<Angle class1="C843" class2="C841" class3="C842" angle="2.268928" k="585.760000"/>
+<Angle class1="O866" class2="C843" class3="C844" angle="1.911136" k="418.400000"/>
+<Angle class1="H871" class2="C843" class3="C844" angle="1.932079" k="313.800000"/>
+<Angle class1="H872" class2="C844" class3="C845" angle="1.932079" k="313.800000"/>
+<Angle class1="H873" class2="C844" class3="C845" angle="1.932079" k="313.800000"/>
+<Angle class1="O852" class2="C845" class3="C846" angle="1.911136" k="418.400000"/>
+<Angle class1="H874" class2="C845" class3="C846" angle="1.932079" k="313.800000"/>
+<Angle class1="H875" class2="C846" class3="C847" angle="1.932079" k="313.800000"/>
+<Angle class1="H876" class2="C846" class3="C847" angle="1.932079" k="313.800000"/>
+<Angle class1="H877" class2="C847" class3="C848" angle="1.932079" k="313.800000"/>
+<Angle class1="H878" class2="C847" class3="C848" angle="1.932079" k="313.800000"/>
+<Angle class1="C850" class2="C848" class3="C849" angle="1.966986" k="488.272800"/>
+<Angle class1="H879" class2="C848" class3="C849" angle="1.932079" k="313.800000"/>
+<Angle class1="H879" class2="C848" class3="C850" angle="1.932079" k="313.800000"/>
+<Angle class1="O852" class2="C850" class3="O851" angle="1.946915" k="774.876800"/>
+<Angle class1="C853" class2="C850" class3="O851" angle="1.917768" k="454.717120"/>
+<Angle class1="C853" class2="C850" class3="O852" angle="1.911136" k="418.400000"/>
+<Angle class1="C844" class2="C845" class3="O852" angle="1.911136" k="418.400000"/>
+<Angle class1="H874" class2="C845" class3="O852" angle="1.911136" k="292.880000"/>
+<Angle class1="C855" class2="C853" class3="O854" angle="2.118830" k="669.440000"/>
+<Angle class1="N857" class2="C855" class3="O856" angle="2.145010" k="669.440000"/>
+<Angle class1="C862" class2="N857" class3="C858" angle="2.059489" k="418.400000"/>
+<Angle class1="H884" class2="C858" class3="C859" angle="1.932079" k="313.800000"/>
+<Angle class1="H885" class2="C858" class3="C859" angle="1.932079" k="313.800000"/>
+<Angle class1="H886" class2="C859" class3="C860" angle="1.932079" k="313.800000"/>
+<Angle class1="H887" class2="C859" class3="C860" angle="1.932079" k="313.800000"/>
+<Angle class1="H888" class2="C860" class3="C861" angle="1.932079" k="313.800000"/>
+<Angle class1="H889" class2="C860" class3="C861" angle="1.932079" k="313.800000"/>
+<Angle class1="H890" class2="C861" class3="C862" angle="1.932079" k="313.800000"/>
+<Angle class1="H891" class2="C861" class3="C862" angle="1.932079" k="313.800000"/>
+<Angle class1="C855" class2="N857" class3="C862" angle="2.127556" k="418.400000"/>
+<Angle class1="N857" class2="C862" class3="C863" angle="1.921608" k="527.184000"/>
+<Angle class1="H892" class2="C862" class3="C863" angle="1.911136" k="292.880000"/>
+<Angle class1="O865" class2="C863" class3="O864" angle="2.153736" k="694.544000"/>
+<Angle class1="C800" class2="C801" class3="O865" angle="1.911136" k="418.400000"/>
+<Angle class1="H893" class2="C801" class3="O865" angle="1.911136" k="292.880000"/>
+<Angle class1="H871" class2="C843" class3="O866" angle="1.911136" k="292.880000"/>
+<Angle class1="H869" class2="C867" class3="H868" angle="1.881465" k="276.144000"/>
+<Angle class1="H870" class2="C867" class3="H868" angle="1.881465" k="276.144000"/>
+<Angle class1="H870" class2="C867" class3="H869" angle="1.881465" k="276.144000"/>
+<Angle class1="H873" class2="C844" class3="H872" angle="1.881465" k="276.144000"/>
+<Angle class1="H876" class2="C846" class3="H875" angle="1.881465" k="276.144000"/>
+<Angle class1="H878" class2="C847" class3="H877" angle="1.881465" k="276.144000"/>
+<Angle class1="H881" class2="C849" class3="H880" angle="1.881465" k="276.144000"/>
+<Angle class1="H882" class2="C849" class3="H880" angle="1.881465" k="276.144000"/>
+<Angle class1="H882" class2="C849" class3="H881" angle="1.881465" k="276.144000"/>
+<Angle class1="H885" class2="C858" class3="H884" angle="1.881465" k="276.144000"/>
+<Angle class1="H887" class2="C859" class3="H886" angle="1.881465" k="276.144000"/>
+<Angle class1="H889" class2="C860" class3="H888" angle="1.881465" k="276.144000"/>
+<Angle class1="H891" class2="C861" class3="H890" angle="1.881465" k="276.144000"/>
+<Angle class1="N857" class2="C862" class3="H892" angle="1.911136" k="292.880000"/>
+<Angle class1="H896" class2="C803" class3="H895" angle="1.881465" k="276.144000"/>
+<Angle class1="H897" class2="C803" class3="H895" angle="1.881465" k="276.144000"/>
+<Angle class1="H897" class2="C803" class3="H896" angle="1.881465" k="276.144000"/>
+<Angle class1="H899" class2="C804" class3="H898" angle="1.881465" k="276.144000"/>
+<Angle class1="H9502" class2="C806" class3="H9501" angle="1.881465" k="276.144000"/>
+<Angle class1="H9504" class2="C807" class3="H9503" angle="1.881465" k="276.144000"/>
+<Angle class1="H9507" class2="C810" class3="H9506" angle="1.881465" k="276.144000"/>
+<Angle class1="H9509" class2="C811" class3="H9508" angle="1.881465" k="276.144000"/>
+<Angle class1="H9513" class2="C815" class3="H9512" angle="1.881465" k="276.144000"/>
+<Angle class1="H9514" class2="C815" class3="H9512" angle="1.881465" k="276.144000"/>
+<Angle class1="H9514" class2="C815" class3="H9513" angle="1.881465" k="276.144000"/>
+<Angle class1="C805" class2="C816" class3="H9515" angle="1.932079" k="313.800000"/>
+<Angle class1="H9516" class2="C816" class3="H9515" angle="1.881465" k="276.144000"/>
+<Angle class1="C805" class2="C816" class3="H9516" angle="1.932079" k="313.800000"/>
+<Angle class1="H9518" class2="C800" class3="H9517" angle="1.881465" k="276.144000"/>
+<Angle class1="H9521" class2="C820" class3="H9520" angle="1.881465" k="276.144000"/>
+<Angle class1="H9522" class2="C820" class3="H9520" angle="1.881465" k="276.144000"/>
+<Angle class1="H9522" class2="C820" class3="H9521" angle="1.881465" k="276.144000"/>
+<Angle class1="H9525" class2="C823" class3="H9524" angle="1.881465" k="276.144000"/>
+<Angle class1="H9526" class2="C823" class3="H9524" angle="1.881465" k="276.144000"/>
+<Angle class1="H9526" class2="C823" class3="H9525" angle="1.881465" k="276.144000"/>
+<Angle class1="H9531" class2="C828" class3="H9530" angle="1.881465" k="276.144000"/>
+<Angle class1="H9532" class2="C828" class3="H9530" angle="1.881465" k="276.144000"/>
+<Angle class1="H9532" class2="C828" class3="H9531" angle="1.881465" k="276.144000"/>
+<Angle class1="H9535" class2="C832" class3="H9534" angle="1.881465" k="276.144000"/>
+<Angle class1="H9536" class2="C832" class3="H9534" angle="1.881465" k="276.144000"/>
+<Angle class1="H9536" class2="C832" class3="H9535" angle="1.881465" k="276.144000"/>
+<Angle class1="H9538" class2="C833" class3="H9537" angle="1.881465" k="276.144000"/>
+<Angle class1="H9541" class2="C835" class3="H9540" angle="1.881465" k="276.144000"/>
+<Angle class1="H9542" class2="C835" class3="H9540" angle="1.881465" k="276.144000"/>
+<Angle class1="H9542" class2="C835" class3="H9541" angle="1.881465" k="276.144000"/>
+<Angle class1="H9549" class2="C842" class3="H9548" angle="1.881465" k="276.144000"/>
+<Angle class1="H9550" class2="C842" class3="H9548" angle="1.881465" k="276.144000"/>
+<Angle class1="H9550" class2="C842" class3="H9549" angle="1.881465" k="276.144000"/>
+<Angle class1="C813" class2="C816" class3="C805" angle="1.966986" k="488.272800"/>
+<Angle class1="C850" class2="O852" class3="C845" angle="1.911136" k="502.080000"/>
+<Angle class1="C861" class2="C862" class3="N857" angle="1.914626" k="669.440000"/>
+<Angle class1="C863" class2="O865" class3="C801" angle="2.040290" k="694.544000"/>
+</HarmonicAngleForce>
+<PeriodicTorsionForce>
+<Proper class1="C803" class2="C802" class3="C801" class4="C800" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C804" class2="C802" class3="C801" class4="C800" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C805" class2="C804" class3="C802" class4="C801" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C806" class2="C805" class3="C804" class4="C802" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C807" class2="C806" class3="C805" class4="C804" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C808" class2="C807" class3="C806" class4="C805" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O809" class2="C808" class3="C807" class4="C806" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C810" class2="O809" class3="C808" class4="C807" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C811" class2="C810" class3="O809" class4="C808" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O812" class2="C811" class3="C810" class4="O809" k1="9.035348" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C813" class2="C808" class3="C807" class4="C806" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O814" class2="C813" class3="C808" class4="C807" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C815" class2="O814" class3="C813" class4="C808" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C816" class2="C813" class3="C808" class4="C807" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C817" class2="C800" class3="C801" class4="C802" k1="-4.309520" k2="-0.654796" k3="0.658980" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O818" class2="C817" class3="C800" class4="C801" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C819" class2="C817" class3="C800" class4="C801" k1="1.046000" k2="2.769808" k3="-0.276144" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C820" class2="C819" class3="C817" class4="C800" k1="1.046000" k2="2.769808" k3="-0.276144" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C821" class2="C819" class3="C817" class4="C800" k1="1.046000" k2="2.769808" k3="-0.276144" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C822" class2="C821" class3="C819" class4="C817" k1="0.723832" k2="0.847260" k3="-1.891168" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C823" class2="C822" class3="C821" class4="C819" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C824" class2="C822" class3="C821" class4="C819" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O825" class2="C824" class3="C822" class4="C821" k1="1.046000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C826" class2="C824" class3="C822" class4="C821" k1="0.723832" k2="0.847260" k3="-1.891168" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O827" class2="C826" class3="C824" class4="C822" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C828" class2="O827" class3="C826" class4="C824" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C829" class2="C826" class3="C824" class4="C822" k1="-4.309520" k2="-0.654796" k3="0.658980" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O830" class2="C829" class3="C826" class4="C824" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C831" class2="C829" class3="C826" class4="C824" k1="1.046000" k2="2.769808" k3="-0.276144" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C832" class2="C831" class3="C829" class4="C826" k1="1.046000" k2="2.769808" k3="-0.276144" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C833" class2="C831" class3="C829" class4="C826" k1="1.046000" k2="2.769808" k3="-0.276144" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C834" class2="C833" class3="C831" class4="C829" k1="-4.309520" k2="-0.654796" k3="0.658980" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C835" class2="C834" class3="C833" class4="C831" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C836" class2="C834" class3="C833" class4="C831" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C837" class2="C836" class3="C834" class4="C833" k1="0.723832" k2="0.847260" k3="-1.891168" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C838" class2="C837" class3="C836" class4="C834" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C839" class2="C838" class3="C837" class4="C836" k1="2.976916" k2="8.483060" k3="1.794936" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C840" class2="C839" class3="C838" class4="C837" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C841" class2="C840" class3="C839" class4="C838" k1="2.976916" k2="8.483060" k3="1.794936" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C842" class2="C841" class3="C840" class4="C839" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C843" class2="C841" class3="C840" class4="C839" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C844" class2="C843" class3="C841" class4="C840" k1="0.723832" k2="0.847260" k3="-1.891168" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C845" class2="C844" class3="C843" class4="C841" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C846" class2="C845" class3="C844" class4="C843" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C847" class2="C846" class3="C845" class4="C844" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C848" class2="C847" class3="C846" class4="C845" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C849" class2="C848" class3="C847" class4="C846" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C850" class2="C848" class3="C847" class4="C846" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O851" class2="C850" class3="C848" class4="C847" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O852" class2="C850" class3="C848" class4="C847" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C853" class2="C850" class3="C848" class4="C847" k1="-4.309520" k2="-0.654796" k3="0.658980" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O854" class2="C853" class3="C850" class4="C848" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C855" class2="C853" class3="C850" class4="C848" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O856" class2="C855" class3="C853" class4="C850" k1="0.000000" k2="1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="N857" class2="C855" class3="C853" class4="C850" k1="-1.046000" k2="0.418400" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C858" class2="N857" class3="C855" class4="C853" k1="0.836800" k2="10.250800" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C859" class2="C858" class3="N857" class4="C855" k1="-1.426744" k2="0.271960" k3="0.707096" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C860" class2="C859" class3="C858" class4="N857" k1="3.288624" k2="0.332628" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C861" class2="C860" class3="C859" class4="C858" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C862" class2="C861" class3="C860" class4="C859" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C863" class2="C862" class3="C861" class4="C860" k1="-4.309520" k2="-0.654796" k3="0.658980" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O864" class2="C863" class3="C862" class4="C861" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O865" class2="C863" class3="C862" class4="C861" k1="0.000000" k2="0.000000" k3="-1.156876" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O866" class2="C843" class3="C841" class4="C840" k1="1.046000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C867" class2="O866" class3="C843" class4="C841" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H868" class2="C867" class3="O866" class4="C843" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H869" class2="C867" class3="O866" class4="C843" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H870" class2="C867" class3="O866" class4="C843" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H871" class2="C843" class3="C841" class4="C840" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H872" class2="C844" class3="C843" class4="C841" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H873" class2="C844" class3="C843" class4="C841" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H874" class2="C845" class3="C844" class4="C843" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H875" class2="C846" class3="C845" class4="C844" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H876" class2="C846" class3="C845" class4="C844" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H877" class2="C847" class3="C846" class4="C845" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H878" class2="C847" class3="C846" class4="C845" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H879" class2="C848" class3="C847" class4="C846" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H880" class2="C849" class3="C848" class4="C847" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H881" class2="C849" class3="C848" class4="C847" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H882" class2="C849" class3="C848" class4="C847" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H883" class2="O851" class3="C850" class4="C848" k1="-1.046000" k2="0.418400" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H884" class2="C858" class3="N857" class4="C855" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H885" class2="C858" class3="N857" class4="C855" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H886" class2="C859" class3="C858" class4="N857" k1="0.000000" k2="0.000000" k3="0.970688" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H887" class2="C859" class3="C858" class4="N857" k1="0.000000" k2="0.000000" k3="0.970688" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H888" class2="C860" class3="C859" class4="C858" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H889" class2="C860" class3="C859" class4="C858" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H890" class2="C861" class3="C860" class4="C859" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H891" class2="C861" class3="C860" class4="C859" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H892" class2="C862" class3="C861" class4="C860" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H893" class2="C801" class3="C800" class4="C817" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H894" class2="C802" class3="C801" class4="C800" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H895" class2="C803" class3="C802" class4="C801" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H896" class2="C803" class3="C802" class4="C801" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H897" class2="C803" class3="C802" class4="C801" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H898" class2="C804" class3="C802" class4="C801" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H899" class2="C804" class3="C802" class4="C801" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9500" class2="C805" class3="C804" class4="C802" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9501" class2="C806" class3="C805" class4="C804" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9502" class2="C806" class3="C805" class4="C804" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9503" class2="C807" class3="C806" class4="C805" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9504" class2="C807" class3="C806" class4="C805" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9505" class2="C808" class3="C807" class4="C806" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9506" class2="C810" class3="O809" class4="C808" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9507" class2="C810" class3="O809" class4="C808" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9508" class2="C811" class3="C810" class4="O809" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9509" class2="C811" class3="C810" class4="O809" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9510" class2="O812" class3="C811" class4="C810" k1="-1.046000" k2="0.418400" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9511" class2="C813" class3="C808" class4="C807" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9512" class2="C815" class3="O814" class4="C813" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9513" class2="C815" class3="O814" class4="C813" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9514" class2="C815" class3="O814" class4="C813" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9515" class2="C816" class3="C813" class4="C808" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9516" class2="C816" class3="C813" class4="C808" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9517" class2="C800" class3="C801" class4="C802" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9518" class2="C800" class3="C801" class4="C802" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9519" class2="C819" class3="C817" class4="C800" k1="0.000000" k2="0.000000" k3="0.575300" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9520" class2="C820" class3="C819" class4="C817" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9521" class2="C820" class3="C819" class4="C817" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9522" class2="C820" class3="C819" class4="C817" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9523" class2="C821" class3="C819" class4="C817" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9524" class2="C823" class3="C822" class4="C821" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9525" class2="C823" class3="C822" class4="C821" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9526" class2="C823" class3="C822" class4="C821" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9527" class2="C824" class3="C822" class4="C821" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9528" class2="O825" class3="C824" class4="C822" k1="-1.882800" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9529" class2="C826" class3="C824" class4="C822" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9530" class2="C828" class3="O827" class4="C826" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9531" class2="C828" class3="O827" class4="C826" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9532" class2="C828" class3="O827" class4="C826" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9533" class2="C831" class3="C829" class4="C826" k1="0.000000" k2="0.000000" k3="0.575300" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9534" class2="C832" class3="C831" class4="C829" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9535" class2="C832" class3="C831" class4="C829" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9536" class2="C832" class3="C831" class4="C829" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9537" class2="C833" class3="C831" class4="C829" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9538" class2="C833" class3="C831" class4="C829" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9539" class2="C834" class3="C833" class4="C831" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9540" class2="C835" class3="C834" class4="C833" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9541" class2="C835" class3="C834" class4="C833" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9542" class2="C835" class3="C834" class4="C833" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9543" class2="C836" class3="C834" class4="C833" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9544" class2="C837" class3="C836" class4="C834" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9545" class2="C838" class3="C837" class4="C836" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9546" class2="C839" class3="C838" class4="C837" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9547" class2="C840" class3="C839" class4="C838" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9548" class2="C842" class3="C841" class4="C840" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9549" class2="C842" class3="C841" class4="C840" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9550" class2="C842" class3="C841" class4="C840" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C863" class2="O865" class3="C801" class4="C802" k1="-2.552240" k2="-0.263592" k3="0.882824" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O865" class2="C801" class3="C802" class4="C803" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H893" class2="C801" class3="C802" class4="C803" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C805" class2="C804" class3="C802" class4="C803" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H898" class2="C804" class3="C802" class4="C803" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H899" class2="C804" class3="C802" class4="C803" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O865" class2="C801" class3="C802" class4="C804" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H893" class2="C801" class3="C802" class4="C804" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H895" class2="C803" class3="C802" class4="C804" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H896" class2="C803" class3="C802" class4="C804" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H897" class2="C803" class3="C802" class4="C804" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H894" class2="C802" class3="C804" class4="C805" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H898" class2="C804" class3="C805" class4="C806" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H899" class2="C804" class3="C805" class4="C806" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C813" class2="C816" class3="C805" class4="C806" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9515" class2="C816" class3="C805" class4="C806" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9516" class2="C816" class3="C805" class4="C806" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C816" class2="C805" class3="C806" class4="C807" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9500" class2="C805" class3="C806" class4="C807" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9501" class2="C806" class3="C807" class4="C808" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9502" class2="C806" class3="C807" class4="C808" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9503" class2="C807" class3="C808" class4="O809" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9504" class2="C807" class3="C808" class4="O809" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O814" class2="C813" class3="C808" class4="O809" k1="-1.150600" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C816" class2="C813" class3="C808" class4="O809" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9511" class2="C813" class3="C808" class4="O809" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C813" class2="C808" class3="O809" class4="C810" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9505" class2="C808" class3="O809" class4="C810" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9506" class2="C810" class3="C811" class4="O812" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9507" class2="C810" class3="C811" class4="O812" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9503" class2="C807" class3="C808" class4="C813" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9504" class2="C807" class3="C808" class4="C813" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9505" class2="C808" class3="C813" class4="O814" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C805" class2="C816" class3="C813" class4="O814" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9515" class2="C816" class3="C813" class4="O814" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9516" class2="C816" class3="C813" class4="O814" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C816" class2="C813" class3="O814" class4="C815" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9511" class2="C813" class3="O814" class4="C815" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9505" class2="C808" class3="C813" class4="C816" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C802" class2="C804" class3="C805" class4="C816" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H898" class2="C804" class3="C805" class4="C816" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H899" class2="C804" class3="C805" class4="C816" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9501" class2="C806" class3="C805" class4="C816" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9502" class2="C806" class3="C805" class4="C816" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O865" class2="C801" class3="C800" class4="C817" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9517" class2="C800" class3="C817" class4="O818" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9518" class2="C800" class3="C817" class4="O818" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C820" class2="C819" class3="C817" class4="O818" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C821" class2="C819" class3="C817" class4="O818" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9519" class2="C819" class3="C817" class4="O818" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9517" class2="C800" class3="C817" class4="C819" k1="0.000000" k2="0.000000" k3="0.575300" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9518" class2="C800" class3="C817" class4="C819" k1="0.000000" k2="0.000000" k3="0.575300" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C822" class2="C821" class3="C819" class4="C820" k1="0.723832" k2="0.847260" k3="-1.891168" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9523" class2="C821" class3="C819" class4="C820" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9520" class2="C820" class3="C819" class4="C821" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9521" class2="C820" class3="C819" class4="C821" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9522" class2="C820" class3="C819" class4="C821" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9519" class2="C819" class3="C821" class4="C822" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9523" class2="C821" class3="C822" class4="C823" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O825" class2="C824" class3="C822" class4="C823" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C826" class2="C824" class3="C822" class4="C823" k1="5.893164" k2="-0.353548" k3="1.135956" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9527" class2="C824" class3="C822" class4="C823" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9523" class2="C821" class3="C822" class4="C824" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9524" class2="C823" class3="C822" class4="C824" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9525" class2="C823" class3="C822" class4="C824" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9526" class2="C823" class3="C822" class4="C824" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O827" class2="C826" class3="C824" class4="O825" k1="9.035348" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C829" class2="C826" class3="C824" class4="O825" k1="-12.118956" k2="0.847260" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9529" class2="C826" class3="C824" class4="O825" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9528" class2="O825" class3="C824" class4="C826" k1="-1.046000" k2="0.418400" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9527" class2="C824" class3="C826" class4="O827" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O830" class2="C829" class3="C826" class4="O827" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C831" class2="C829" class3="C826" class4="O827" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C829" class2="C826" class3="O827" class4="C828" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9529" class2="C826" class3="O827" class4="C828" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9527" class2="C824" class3="C826" class4="C829" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9529" class2="C826" class3="C829" class4="O830" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C832" class2="C831" class3="C829" class4="O830" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C833" class2="C831" class3="C829" class4="O830" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9533" class2="C831" class3="C829" class4="O830" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9529" class2="C826" class3="C829" class4="C831" k1="0.000000" k2="0.000000" k3="0.575300" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C834" class2="C833" class3="C831" class4="C832" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9537" class2="C833" class3="C831" class4="C832" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9538" class2="C833" class3="C831" class4="C832" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9534" class2="C832" class3="C831" class4="C833" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9535" class2="C832" class3="C831" class4="C833" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9536" class2="C832" class3="C831" class4="C833" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9533" class2="C831" class3="C833" class4="C834" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9537" class2="C833" class3="C834" class4="C835" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9538" class2="C833" class3="C834" class4="C835" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C837" class2="C836" class3="C834" class4="C835" k1="0.723832" k2="0.847260" k3="-1.891168" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9543" class2="C836" class3="C834" class4="C835" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9537" class2="C833" class3="C834" class4="C836" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9538" class2="C833" class3="C834" class4="C836" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9540" class2="C835" class3="C834" class4="C836" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9541" class2="C835" class3="C834" class4="C836" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9542" class2="C835" class3="C834" class4="C836" k1="0.000000" k2="0.000000" k3="0.765672" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9539" class2="C834" class3="C836" class4="C837" k1="0.000000" k2="0.000000" k3="-0.778224" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9543" class2="C836" class3="C837" class4="C838" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9544" class2="C837" class3="C838" class4="C839" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9545" class2="C838" class3="C839" class4="C840" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9546" class2="C839" class3="C840" class4="C841" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9547" class2="C840" class3="C841" class4="C842" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C844" class2="C843" class3="C841" class4="C842" k1="5.893164" k2="-0.353548" k3="1.135956" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O866" class2="C843" class3="C841" class4="C842" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H871" class2="C843" class3="C841" class4="C842" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9547" class2="C840" class3="C841" class4="C843" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9548" class2="C842" class3="C841" class4="C843" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9549" class2="C842" class3="C841" class4="C843" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9550" class2="C842" class3="C841" class4="C843" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C867" class2="O866" class3="C843" class4="C844" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O866" class2="C843" class3="C844" class4="C845" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H871" class2="C843" class3="C844" class4="C845" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H872" class2="C844" class3="C845" class4="C846" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H873" class2="C844" class3="C845" class4="C846" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C850" class2="O852" class3="C845" class4="C846" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O852" class2="C845" class3="C846" class4="C847" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H874" class2="C845" class3="C846" class4="C847" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H875" class2="C846" class3="C847" class4="C848" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H876" class2="C846" class3="C847" class4="C848" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H877" class2="C847" class3="C848" class4="C849" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H878" class2="C847" class3="C848" class4="C849" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O851" class2="C850" class3="C848" class4="C849" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O852" class2="C850" class3="C848" class4="C849" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C853" class2="C850" class3="C848" class4="C849" k1="-4.309520" k2="-0.654796" k3="0.658980" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H877" class2="C847" class3="C848" class4="C850" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H878" class2="C847" class3="C848" class4="C850" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H880" class2="C849" class3="C848" class4="C850" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H881" class2="C849" class3="C848" class4="C850" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H882" class2="C849" class3="C848" class4="C850" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H879" class2="C848" class3="C850" class4="O851" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C845" class2="O852" class3="C850" class4="O851" k1="-0.784500" k2="-2.840936" k3="0.008368" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O854" class2="C853" class3="C850" class4="O851" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C855" class2="C853" class3="C850" class4="O851" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H879" class2="C848" class3="C850" class4="O852" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H883" class2="O851" class3="C850" class4="O852" k1="-2.629644" k2="-3.778152" k3="0.006276" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O854" class2="C853" class3="C850" class4="O852" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C855" class2="C853" class3="C850" class4="O852" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C843" class2="C844" class3="C845" class4="O852" k1="2.719600" k2="-1.046000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H872" class2="C844" class3="C845" class4="O852" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H873" class2="C844" class3="C845" class4="O852" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H875" class2="C846" class3="C845" class4="O852" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H876" class2="C846" class3="C845" class4="O852" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H879" class2="C848" class3="C850" class4="C853" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H883" class2="O851" class3="C850" class4="C853" k1="6.276000" k2="11.506000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C845" class2="O852" class3="C850" class4="C853" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="O856" class2="C855" class3="C853" class4="O854" k1="3.347200" k2="6.694400" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="N857" class2="C855" class3="C853" class4="O854" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C858" class2="N857" class3="C855" class4="O856" k1="0.000000" k2="12.738188" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C862" class2="N857" class3="C855" class4="O856" k1="0.000000" k2="12.738188" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C861" class2="C862" class3="N857" class4="C858" k1="9.943276" k2="-1.535528" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C863" class2="C862" class3="N857" class4="C858" k1="-3.633804" k2="2.617092" k3="-7.324092" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H892" class2="C862" class3="N857" class4="C858" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C862" class2="N857" class3="C858" class4="C859" k1="9.943276" k2="-1.535528" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H884" class2="C858" class3="C859" class4="C860" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H885" class2="C858" class3="C859" class4="C860" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H886" class2="C859" class3="C860" class4="C861" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H887" class2="C859" class3="C860" class4="C861" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H888" class2="C860" class3="C861" class4="C862" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H889" class2="C860" class3="C861" class4="C862" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C853" class2="C855" class3="N857" class4="C862" k1="0.836800" k2="10.250800" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H884" class2="C858" class3="N857" class4="C862" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H885" class2="C858" class3="N857" class4="C862" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H890" class2="C861" class3="C862" class4="C863" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H891" class2="C861" class3="C862" class4="C863" k1="0.000000" k2="0.000000" k3="-0.209200" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C855" class2="N857" class3="C862" class4="C863" k1="-5.253012" k2="0.439320" k3="-0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="N857" class2="C862" class3="C863" class4="O864" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H892" class2="C862" class3="C863" class4="O864" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C801" class2="O865" class3="C863" class4="O864" k1="0.000000" k2="10.719408" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="N857" class2="C862" class3="C863" class4="O865" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H892" class2="C862" class3="C863" class4="O865" k1="0.000000" k2="0.000000" k3="0.276144" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9517" class2="C800" class3="C801" class4="O865" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9518" class2="C800" class3="C801" class4="O865" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H894" class2="C802" class3="C801" class4="O865" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H872" class2="C844" class3="C843" class4="O866" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H873" class2="C844" class3="C843" class4="O866" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H871" class2="C843" class3="O866" class4="C867" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H872" class2="C844" class3="C843" class4="H871" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H873" class2="C844" class3="C843" class4="H871" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H874" class2="C845" class3="C844" class4="H872" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H874" class2="C845" class3="C844" class4="H873" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H875" class2="C846" class3="C845" class4="H874" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H876" class2="C846" class3="C845" class4="H874" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C850" class2="O852" class3="C845" class4="H874" k1="0.000000" k2="0.000000" k3="1.589920" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H877" class2="C847" class3="C846" class4="H875" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H878" class2="C847" class3="C846" class4="H875" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H877" class2="C847" class3="C846" class4="H876" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H878" class2="C847" class3="C846" class4="H876" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H879" class2="C848" class3="C847" class4="H877" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H879" class2="C848" class3="C847" class4="H878" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H880" class2="C849" class3="C848" class4="H879" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H881" class2="C849" class3="C848" class4="H879" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H882" class2="C849" class3="C848" class4="H879" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H886" class2="C859" class3="C858" class4="H884" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H887" class2="C859" class3="C858" class4="H884" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H886" class2="C859" class3="C858" class4="H885" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H887" class2="C859" class3="C858" class4="H885" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H888" class2="C860" class3="C859" class4="H886" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H889" class2="C860" class3="C859" class4="H886" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H888" class2="C860" class3="C859" class4="H887" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H889" class2="C860" class3="C859" class4="H887" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H890" class2="C861" class3="C860" class4="H888" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H891" class2="C861" class3="C860" class4="H888" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H890" class2="C861" class3="C860" class4="H889" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H891" class2="C861" class3="C860" class4="H889" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="N857" class2="C862" class3="C861" class4="H890" k1="0.000000" k2="0.000000" k3="0.970688" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H892" class2="C862" class3="C861" class4="H890" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="N857" class2="C862" class3="C861" class4="H891" k1="0.000000" k2="0.000000" k3="0.970688" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H892" class2="C862" class3="C861" class4="H891" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C855" class2="N857" class3="C862" class4="H892" k1="0.000000" k2="0.000000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9517" class2="C800" class3="C801" class4="H893" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9518" class2="C800" class3="C801" class4="H893" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H894" class2="C802" class3="C801" class4="H893" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C863" class2="O865" class3="C801" class4="H893" k1="0.000000" k2="0.000000" k3="0.414216" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H895" class2="C803" class3="C802" class4="H894" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H896" class2="C803" class3="C802" class4="H894" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H897" class2="C803" class3="C802" class4="H894" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H898" class2="C804" class3="C802" class4="H894" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H899" class2="C804" class3="C802" class4="H894" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9500" class2="C805" class3="C804" class4="H898" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9500" class2="C805" class3="C804" class4="H899" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9501" class2="C806" class3="C805" class4="H9500" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9502" class2="C806" class3="C805" class4="H9500" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C813" class2="C816" class3="C805" class4="H9500" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9515" class2="C816" class3="C805" class4="H9500" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9516" class2="C816" class3="C805" class4="H9500" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9503" class2="C807" class3="C806" class4="H9501" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9504" class2="C807" class3="C806" class4="H9501" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9503" class2="C807" class3="C806" class4="H9502" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9504" class2="C807" class3="C806" class4="H9502" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9505" class2="C808" class3="C807" class4="H9503" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9505" class2="C808" class3="C807" class4="H9504" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9511" class2="C813" class3="C808" class4="H9505" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9508" class2="C811" class3="C810" class4="H9506" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9509" class2="C811" class3="C810" class4="H9506" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9508" class2="C811" class3="C810" class4="H9507" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9509" class2="C811" class3="C810" class4="H9507" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9510" class2="O812" class3="C811" class4="H9508" k1="0.000000" k2="0.000000" k3="0.736384" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9510" class2="O812" class3="C811" class4="H9509" k1="0.000000" k2="0.000000" k3="0.736384" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C805" class2="C816" class3="C813" class4="H9511" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9515" class2="C816" class3="C813" class4="H9511" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9516" class2="C816" class3="C813" class4="H9511" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C804" class2="C805" class3="C816" class4="H9515" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C804" class2="C805" class3="C816" class4="H9516" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9520" class2="C820" class3="C819" class4="H9519" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9521" class2="C820" class3="C819" class4="H9519" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9522" class2="C820" class3="C819" class4="H9519" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9523" class2="C821" class3="C819" class4="H9519" k1="0.000000" k2="0.000000" k3="0.665256" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9528" class2="O825" class3="C824" class4="H9527" k1="0.000000" k2="0.000000" k3="0.736384" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9529" class2="C826" class3="C824" class4="H9527" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9534" class2="C832" class3="C831" class4="H9533" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9535" class2="C832" class3="C831" class4="H9533" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9536" class2="C832" class3="C831" class4="H9533" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9537" class2="C833" class3="C831" class4="H9533" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9538" class2="C833" class3="C831" class4="H9533" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9539" class2="C834" class3="C833" class4="H9537" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9539" class2="C834" class3="C833" class4="H9538" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9540" class2="C835" class3="C834" class4="H9539" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9541" class2="C835" class3="C834" class4="H9539" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9542" class2="C835" class3="C834" class4="H9539" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9543" class2="C836" class3="C834" class4="H9539" k1="0.000000" k2="0.000000" k3="0.665256" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9544" class2="C837" class3="C836" class4="H9543" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9545" class2="C838" class3="C837" class4="H9544" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9546" class2="C839" class3="C838" class4="H9545" k1="0.000000" k2="29.288000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="H9547" class2="C840" class3="C839" class4="H9546" k1="0.000000" k2="0.000000" k3="0.627600" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C808" class2="C813" class3="C816" class4="C805" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C804" class2="C805" class3="C816" class4="C813" k1="1.778200" k2="-0.418400" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C848" class2="C850" class3="O852" class4="C845" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C844" class2="C845" class3="O852" class4="C850" k1="0.523000" k2="-0.523000" k3="1.046000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C860" class2="C861" class3="C862" class4="N857" k1="3.288624" k2="0.332628" k3="0.418400" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C855" class2="N857" class3="C862" class4="C861" k1="-1.426744" k2="0.271960" k3="0.707096" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C862" class2="C863" class3="O865" class4="C801" k1="9.767548" k2="10.719408" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Proper class1="C800" class2="C801" class3="O865" class4="C863" k1="-2.552240" k2="-0.263592" k3="0.882824" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C817" class2="C800" class3="O818" class4="C819" k1="0.000000" k2="43.932000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C821" class2="C819" class3="C822" class4="H9523" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C822" class2="C821" class3="C823" class4="C824" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C829" class2="C826" class3="O830" class4="C831" k1="0.000000" k2="43.932000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C836" class2="C834" class3="C837" class4="H9543" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C837" class2="C836" class3="C838" class4="H9544" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C838" class2="C837" class3="C839" class4="H9545" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C839" class2="C838" class3="C840" class4="H9546" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C840" class2="C839" class3="C841" class4="H9547" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C841" class2="C840" class3="C842" class4="C843" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C853" class2="C850" class3="O854" class4="C855" k1="0.000000" k2="43.932000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C855" class2="C853" class3="O856" class4="N857" k1="0.000000" k2="43.932000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="N857" class2="C855" class3="C858" class4="C862" k1="0.000000" k2="10.460000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+<Improper class1="C863" class2="C862" class3="O864" class4="O865" k1="0.000000" k2="43.932000" k3="0.000000" k4="0.000000" periodicity1="1" periodicity2="2" periodicity3="3" periodicity4="4" phase1="0.00" phase2="3.141592653589793" phase3="0.00" phase4="3.141592653589793"/>
+</PeriodicTorsionForce>
+<NonbondedForce coulomb14scale="0.5" lj14scale="0.5">
+<Atom type="opls_800" charge="-0.253628" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_801" charge="0.082945" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_802" charge="-0.118665" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_803" charge="-0.249444" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_804" charge="-0.161178" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_805" charge="-0.098213" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_806" charge="-0.165736" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_807" charge="-0.166586" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_808" charge="0.085848" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_809" charge="-0.400875" sigma="0.290000" epsilon="0.585760"/>
+<Atom type="opls_810" charge="-0.052892" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_811" charge="0.114865" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_812" charge="-0.690454" sigma="0.312000" epsilon="0.711280"/>
+<Atom type="opls_813" charge="0.050255" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_814" charge="-0.378733" sigma="0.290000" epsilon="0.585760"/>
+<Atom type="opls_815" charge="-0.053328" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_816" charge="-0.195119" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_817" charge="0.375023" sigma="0.355000" epsilon="0.292880"/>
+<Atom type="opls_818" charge="-0.436363" sigma="0.296000" epsilon="0.878640"/>
+<Atom type="opls_819" charge="-0.124696" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_820" charge="-0.223924" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_821" charge="-0.191184" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_822" charge="-0.098440" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_823" charge="-0.204101" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_824" charge="0.209180" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_825" charge="-0.671123" sigma="0.312000" epsilon="0.711280"/>
+<Atom type="opls_826" charge="-0.032916" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_827" charge="-0.385583" sigma="0.290000" epsilon="0.585760"/>
+<Atom type="opls_828" charge="-0.055872" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_829" charge="0.392131" sigma="0.355000" epsilon="0.292880"/>
+<Atom type="opls_830" charge="-0.454604" sigma="0.296000" epsilon="0.878640"/>
+<Atom type="opls_831" charge="-0.142547" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_832" charge="-0.227019" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_833" charge="-0.153012" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_834" charge="-0.065545" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_835" charge="-0.228567" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_836" charge="-0.188222" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_837" charge="-0.152639" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_838" charge="-0.141421" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_839" charge="-0.144719" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_840" charge="-0.146535" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_841" charge="-0.119927" sigma="0.355000" epsilon="0.317984"/>
+<Atom type="opls_842" charge="-0.195839" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_843" charge="0.122293" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_844" charge="-0.200907" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_845" charge="0.102938" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_846" charge="-0.209216" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_847" charge="-0.163200" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_848" charge="-0.126340" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_849" charge="-0.220909" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_850" charge="0.313835" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_851" charge="-0.583160" sigma="0.312000" epsilon="0.711280"/>
+<Atom type="opls_852" charge="-0.413762" sigma="0.290000" epsilon="0.585760"/>
+<Atom type="opls_853" charge="0.328979" sigma="0.355000" epsilon="0.292880"/>
+<Atom type="opls_854" charge="-0.372215" sigma="0.296000" epsilon="0.878640"/>
+<Atom type="opls_855" charge="0.538353" sigma="0.355000" epsilon="0.292880"/>
+<Atom type="opls_856" charge="-0.429178" sigma="0.296000" epsilon="0.878640"/>
+<Atom type="opls_857" charge="-0.832041" sigma="0.325000" epsilon="0.711280"/>
+<Atom type="opls_858" charge="0.113495" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_859" charge="-0.191387" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_860" charge="-0.178590" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_861" charge="-0.174580" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_862" charge="0.179007" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_863" charge="0.446198" sigma="0.355000" epsilon="0.292880"/>
+<Atom type="opls_864" charge="-0.486821" sigma="0.296000" epsilon="0.878640"/>
+<Atom type="opls_865" charge="-0.335576" sigma="0.290000" epsilon="0.585760"/>
+<Atom type="opls_866" charge="-0.376582" sigma="0.290000" epsilon="0.585760"/>
+<Atom type="opls_867" charge="-0.048870" sigma="0.350000" epsilon="0.276144"/>
+<Atom type="opls_868" charge="0.078153" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_869" charge="0.078153" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_870" charge="0.078153" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_871" charge="0.091111" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_872" charge="0.110983" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_873" charge="0.110983" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_874" charge="0.129082" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_875" charge="0.100242" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_876" charge="0.100242" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_877" charge="0.096524" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_878" charge="0.096524" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_879" charge="0.121501" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_880" charge="0.086289" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_881" charge="0.086289" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_882" charge="0.086289" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_883" charge="0.446598" sigma="0.000000" epsilon="0.000000"/>
+<Atom type="opls_884" charge="0.117683" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_885" charge="0.117683" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_886" charge="0.106345" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_887" charge="0.106345" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_888" charge="0.105796" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_889" charge="0.105796" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_890" charge="0.118053" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_891" charge="0.118053" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_892" charge="0.164461" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_893" charge="0.124137" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_894" charge="0.119065" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_895" charge="0.094013" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_896" charge="0.094013" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_897" charge="0.094013" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_898" charge="0.093796" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_899" charge="0.093796" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9500" charge="0.096987" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9501" charge="0.099452" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9502" charge="0.099452" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9503" charge="0.104181" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9504" charge="0.104181" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9505" charge="0.102414" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9506" charge="0.087496" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9507" charge="0.087496" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9508" charge="0.101163" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9509" charge="0.101163" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9510" charge="0.432348" sigma="0.000000" epsilon="0.000000"/>
+<Atom type="opls_9511" charge="0.087836" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9512" charge="0.084203" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9513" charge="0.084203" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9514" charge="0.084203" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9515" charge="0.097393" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9516" charge="0.097393" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9517" charge="0.137401" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9518" charge="0.137401" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9519" charge="0.132421" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9520" charge="0.094934" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9521" charge="0.094934" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9522" charge="0.094934" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9523" charge="0.133095" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9524" charge="0.106546" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9525" charge="0.106546" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9526" charge="0.106546" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9527" charge="0.097626" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9528" charge="0.426583" sigma="0.000000" epsilon="0.000000"/>
+<Atom type="opls_9529" charge="0.125770" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9530" charge="0.092347" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9531" charge="0.092347" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9532" charge="0.092347" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9533" charge="0.123285" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9534" charge="0.091578" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9535" charge="0.091578" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9536" charge="0.091578" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9537" charge="0.098176" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9538" charge="0.098176" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9539" charge="0.099583" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9540" charge="0.084283" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9541" charge="0.084283" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9542" charge="0.084283" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9543" charge="0.138033" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9544" charge="0.147817" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9545" charge="0.157952" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9546" charge="0.133619" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9547" charge="0.162488" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9548" charge="0.092471" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9549" charge="0.092471" sigma="0.250000" epsilon="0.125520"/>
+<Atom type="opls_9550" charge="0.092478" sigma="0.250000" epsilon="0.125520"/>
+</NonbondedForce>
+</ForceField>

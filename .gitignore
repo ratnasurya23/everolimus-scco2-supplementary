@@ -1,0 +1,21 @@
+# OS and Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Outputs written when the code is re-run (published copies are in S3_MD_results/ and S4_ML_results/)
+code/md/runs/
+code/md/runs_gaff2/
+code/md/results/
+code/md/results_gaff2/
+code/md/report.html
+code/md/logs/
+code/md/env/
+code/md/.mamba/
+code/md/param_opls/orca/scans/*/*.out
+code/ml/results/
+code/ml/results_group_tuned/
+code/ml/report.html
+
+# Office lock files
+~$*

@@ -1,0 +1,13 @@
+[paper-style figures] ['Extra Trees', 'CatBoost', 'AdaBoost', 'Random Forest']
+    Fig2_like_external_solubility_vs_P_and_density
+    FigS1_like_all_compounds_solubility_vs_P
+    Fig3_like_parity_holdout
+    Fig3_like_parity_external_compound
+    Fig4_like_residuals_holdout
+    Fig5_like_AARD_and_residuals_external_compound
+    Fig6_like_isotherms_external_compound
+    Fig7_like_SHAP_Extra_Trees
+    Fig7_like_SHAP_CatBoost
+    Fig7_like_SHAP_AdaBoost
+    Fig7_like_SHAP_Random_Forest
+done: results/figures_paper

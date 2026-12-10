@@ -1,0 +1,47 @@
+# OPLS-AA settings for LIG, written by LigParGen.
+#
+# WHY THIS FILE EXISTS. The data file beside it holds the parameters, but not the conventions
+# they were derived with, and LAMMPS cannot guess them. These four lines matter:
+#
+#   special_bonds   LAMMPS removes 1-4 interactions entirely (0.0 0.0 0.0); OPLS keeps them at
+#                   half strength. On ethanol that one default is worth 11 kcal/mol.
+#   pair_modify     OPLS combines unlike atom types geometrically, not by Lorentz-Berthelot.
+#   boundary        m m m: the box follows the atoms but never shrinks below the data file's.
+#                   With fixed walls (f f f) a larger molecule minimised or run lost atoms
+#                   through the wall ("Angle atoms ... missing"); shrink-wrapped (s s s) gave a
+#                   flat molecule a box of no thickness ("box size << cutoff").
+#   improper_style  The data file writes impropers in cvff form; without this line LAMMPS stops
+#                   at "Must define improper_style before Improper Coeffs" (any molecule with
+#                   an aromatic ring, carbonyl or amide; a user's PEEK, 22 Oct 2026).
+#
+# With the settings below, LAMMPS agrees with GROMACS and OpenMM on this molecule's energy to
+# about 0.01 kcal/mol (checked on nine molecules, 23 Oct 2026; the rest is coordinate rounding). Run it as it stands and it prints that energy, as a check.
+#
+#   lmp -in LIG.lammps.in
+#
+# For a condensed-phase system, replace the cut-offs with something like 10-12 A and add a
+# long-range Coulomb solver (kspace_style pppm 1.0e-4), and set `boundary p p p`.
+
+units           real
+atom_style      full
+boundary        m m m
+
+pair_style      lj/cut/coul/cut 40.0 40.0
+pair_modify     mix geometric tail no
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+special_bonds   lj/coul 0.0 0.0 0.5
+
+read_data       LIG.lammps.lmp
+
+neighbor        2.0 bin
+run             0
+
+variable        e equal pe
+print           "LIG: ${e} kcal/mol"
+
+# A minimisation, if you want one:
+# min_style      cg
+# minimize       1.0e-6 1.0e-8 10000 100000

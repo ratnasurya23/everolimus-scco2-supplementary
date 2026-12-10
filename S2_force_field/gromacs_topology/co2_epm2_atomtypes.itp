@@ -1,0 +1,7 @@
+; EPM2 atom types (kJ/mol, nm). eps = (eps/kB) * 0.00831446 kJ/mol/K
+; Cross terms by the topology's combining rule. OPLS-AA run (comb-rule 3, geometric): C-O sigma 0.28917 nm,
+; eps 0.39567 kJ/mol (47.59 K) = the paper's Table 2 (0.2892 nm / 47.588 K). (GAFF2 run, Lorentz-Berthelot: 0.2895 nm.)
+[ atomtypes ]
+; name   at.num  mass      charge  ptype  sigma    epsilon
+C_co2    6       12.0110   0.0000  A      0.2757   0.233878
+O_co2    8       15.9994   0.0000  A      0.3033   0.669370
