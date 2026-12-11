@@ -82,8 +82,3 @@ These were left out because of their size. They are available from the authors o
   inputs, the optimised geometry, the Hessian, the CHELPG output and all torsion-scan outputs.
 - Cached ML models, about 140 MB. Re-running the ML pipeline rebuilds them in about 20 minutes.
 
-## Reference
-
-[1] H. Behjati Rad, J. Karimi Sabet, F. Varaminian, Determination of valsartan solubility in supercritical carbon
-dioxide: experimental measurement and molecular dynamics simulation, J. Mol. Liq. 294 (2019) 111636.
-https://doi.org/10.1016/j.molliq.2019.111636
